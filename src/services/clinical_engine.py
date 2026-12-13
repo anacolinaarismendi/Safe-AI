@@ -40,7 +40,13 @@ class ClinicalEngine:
     @property
     def pipeline(self):
         if self._pipeline is None and self.pipeline_path.exists():
-            self._pipeline = joblib.load(self.pipeline_path)
+            try:
+                self._pipeline = joblib.load(self.pipeline_path)
+            except Exception as exc:
+                raise ModelInferenceError(
+                    f"Error al cargar el pipeline del modelo desde '{self.pipeline_path}': {exc}. "
+                    "Ejecute `python src/train_model.py` para regenerarlo con la versión actual de scikit-learn."
+                ) from exc
         return self._pipeline
 
     def get_connection(self) -> sqlite3.Connection:

@@ -31,6 +31,10 @@ jobs:
         run: |
           ruff check .
 
+      - name: Entrenar Pipeline Auxiliar
+        run: |
+          python src/train_model.py
+
       - name: Ejecutar Suite de Tests Automatizados con Pytest
         run: |
           pytest tests/ -v

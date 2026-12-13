@@ -83,3 +83,19 @@ def test_broken_pipeline_raises_error_instead_of_zero():
             especialidad="Cardiología",
             nombres_medicamentos=["Acenocumarol", "Ibuprofeno"],
         )
+
+
+def test_corrupted_pipeline_raises_error_instead_of_zero(tmp_path):
+    """Si el archivo del pipeline está corrupto o es incompatible, debe lanzar ModelInferenceError."""
+    bad_pkl = tmp_path / "corrupto.pkl"
+    bad_pkl.write_bytes(b"not a valid joblib pickle")
+
+    engine_corrupto = ClinicalEngine(pipeline_path=bad_pkl)
+    with pytest.raises(ModelInferenceError, match="Error al cargar el pipeline"):
+        engine_corrupto.evaluar_vulnerabilidad_paciente(
+            edad=70,
+            genero="M",
+            condiciones_previas="Hipertensión",
+            especialidad="Cardiología",
+            nombres_medicamentos=["Acenocumarol", "Ibuprofeno"],
+        )
