@@ -1,0 +1,122 @@
+[
+  {
+    "feature": "edad",
+    "importance": 0.1698
+  },
+  {
+    "feature": "condiciones_previas_fibrilación auricular y fallo cardíaco leve",
+    "importance": 0.1303
+  },
+  {
+    "feature": "condiciones_previas_insuficiencia cardíaca congestiva (nyha iii)",
+    "importance": 0.1289
+  },
+  {
+    "feature": "tiene_cardiovascular",
+    "importance": 0.088
+  },
+  {
+    "feature": "num_medicamentos",
+    "importance": 0.0772
+  },
+  {
+    "feature": "es_mayor_65",
+    "importance": 0.0683
+  },
+  {
+    "feature": "condiciones_previas_artrosis crónica de rodilla e hipertensión",
+    "importance": 0.0596
+  },
+  {
+    "feature": "tiene_anticoagulante",
+    "importance": 0.0468
+  },
+  {
+    "feature": "condiciones_previas_epoc y asma bronquial",
+    "importance": 0.0443
+  },
+  {
+    "feature": "condiciones_previas_cardiopatía isquémica, hta e hipercolesterolemia",
+    "importance": 0.0307
+  },
+  {
+    "feature": "hiper_polifarmacia",
+    "importance": 0.0258
+  },
+  {
+    "feature": "es_polifarmacia",
+    "importance": 0.0193
+  },
+  {
+    "feature": "tiene_aine",
+    "importance": 0.0164
+  },
+  {
+    "feature": "condiciones_previas_diabetes tipo 2, hta y dislipidemia",
+    "importance": 0.0128
+  },
+  {
+    "feature": "condiciones_previas_ninguna (control preventivo)",
+    "importance": 0.0111
+  },
+  {
+    "feature": "condiciones_previas_trastorno depresivo mayor e insomnio",
+    "importance": 0.0096
+  },
+  {
+    "feature": "tiene_psicofarmaco",
+    "importance": 0.0085
+  },
+  {
+    "feature": "especialidad_atención primaria / familia",
+    "importance": 0.0073
+  },
+  {
+    "feature": "especialidad_geriatría",
+    "importance": 0.0066
+  },
+  {
+    "feature": "genero_f",
+    "importance": 0.0064
+  },
+  {
+    "feature": "genero_m",
+    "importance": 0.0055
+  },
+  {
+    "feature": "especialidad_medicina interna",
+    "importance": 0.0049
+  },
+  {
+    "feature": "especialidad_urgencias hospitalarias",
+    "importance": 0.0044
+  },
+  {
+    "feature": "especialidad_psiquiatría",
+    "importance": 0.0043
+  },
+  {
+    "feature": "especialidad_endocrinología",
+    "importance": 0.0034
+  },
+  {
+    "feature": "especialidad_neumología",
+    "importance": 0.0034
+  },
+  {
+    "feature": "especialidad_cardiología",
+    "importance": 0.0027
+  },
+  {
+    "feature": "especialidad_medicina general",
+    "importance": 0.0017
+  },
+  {
+    "feature": "especialidad_neurología",
+    "importance": 0.0013
+  },
+  {
+    "feature": "especialidad_reumatología",
+    "importance": 0.0007
+  }
+]

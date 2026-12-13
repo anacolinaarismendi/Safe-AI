@@ -1,0 +1,6 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Configuración de GitHub Linguist para estadísticas del repositorio
+# Evita que el JSON y outputs en base64 de los notebooks opaquen el código Python
+*.ipynb linguist-detectable=false

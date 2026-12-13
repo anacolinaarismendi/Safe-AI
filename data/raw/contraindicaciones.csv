@@ -1,0 +1,10 @@
+id_contraindicacion,id_medicamento,condicion,gravedad,advertencia,alternativa_sugerida
+1,9,Insuficiencia Cardíaca Congestiva (NYHA III),absoluta,Los AINEs provocan retención hidrosalina severa y descompensación cardíaca aguda.,Paracetamol (máx. 3g/día) o analgesia tópica
+2,9,Fibrilación Auricular y Fallo Cardíaco Leve,grave,Riesgo de empeoramiento hemodinámico y sangrado si el paciente está anticoagulado.,Paracetamol o Metamizol
+3,10,Insuficiencia Cardíaca Congestiva (NYHA III),absoluta,Sobrecarga de volumen y empeoramiento sintomático de disnea.,Paracetamol
+4,11,Insuficiencia Cardíaca Congestiva (NYHA III),absoluta,Riesgo trombótico cardiovascular elevado y retención de líquidos.,Paracetamol
+5,12,Insuficiencia Cardíaca Congestiva (NYHA III),absoluta,Nefrotoxicidad aguda extrema y colapso circulatorio.,Paracetamol
+6,32,EPOC y Asma Bronquial,grave,Broncoespasmo refractario por bloqueo de receptores beta-2 pulmonares.,Amlodipino o calcioantagonista alternativo
+7,30,EPOC y Asma Bronquial,moderada,Usar con precaución; vigilar broncoespasmo y espirometría.,Calcioantagonista o IECA
+8,29,EPOC y Asma Bronquial,grave,Riesgo de hiperreactividad bronquial y broncoconstricción aguda.,Amlodipino
+9,47,Insuficiencia Cardíaca Congestiva (NYHA III),moderada,Precaución por riesgo de hipoperfusión tisular y acidosis láctica.,Insulina o Inhibidores SGLT2/DPP-4 con monitorización

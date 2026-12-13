@@ -1,0 +1,904 @@
+id_consulta,edad,genero,condiciones_previas,especialidad,fecha,num_medicamentos,tiene_anticoagulante,tiene_aine,tiene_cardiovascular,tiene_psicofarmaco,hubo_interaccion,es_polifarmacia,hiper_polifarmacia,es_mayor_65
+1,69,m,artrosis crónica de rodilla e hipertensión,cardiología,2026-04-27,5,0,1,1,0,1,1,1,1
+2,69,m,artrosis crónica de rodilla e hipertensión,medicina interna,2025-12-04,3,0,0,1,0,0,1,0,1
+3,69,m,artrosis crónica de rodilla e hipertensión,medicina interna,2026-02-22,3,0,0,1,0,0,1,0,1
+4,51,m,epoc y asma bronquial,urgencias hospitalarias,2026-02-28,4,0,0,0,0,0,1,0,0
+5,51,m,epoc y asma bronquial,atención primaria / familia,2026-08-31,4,0,0,0,0,0,1,0,0
+6,51,m,epoc y asma bronquial,neumología,2025-10-26,4,0,0,0,1,0,1,0,0
+7,51,m,epoc y asma bronquial,urgencias hospitalarias,2025-10-26,4,0,1,0,0,0,1,0,0
+8,85,m,"cardiopatía isquémica, hta e hipercolesterolemia",geriatría,2026-04-04,6,1,1,1,0,1,1,1,1
+9,85,m,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2025-10-26,4,1,0,1,0,0,1,0,1
+10,85,m,"cardiopatía isquémica, hta e hipercolesterolemia",medicina interna,2026-08-30,6,1,0,1,0,1,1,1,1
+11,85,m,"cardiopatía isquémica, hta e hipercolesterolemia",cardiología,2026-06-03,5,1,1,1,0,0,1,1,1
+12,79,m,artrosis crónica de rodilla e hipertensión,cardiología,2025-12-25,4,0,0,1,0,0,1,0,1
+13,79,m,artrosis crónica de rodilla e hipertensión,neurología,2026-06-21,5,0,1,1,0,0,1,1,1
+14,79,m,artrosis crónica de rodilla e hipertensión,psiquiatría,2026-09-01,3,0,0,1,0,0,1,0,1
+15,60,f,epoc y asma bronquial,urgencias hospitalarias,2025-10-24,5,0,0,0,1,0,1,1,0
+16,60,f,epoc y asma bronquial,urgencias hospitalarias,2026-05-13,3,0,0,0,0,0,1,0,0
+17,72,f,fibrilación auricular y fallo cardíaco leve,medicina interna,2025-11-16,3,1,0,1,0,1,1,0,1
+18,72,f,fibrilación auricular y fallo cardíaco leve,medicina interna,2026-08-07,4,1,0,1,0,1,1,0,1
+19,72,f,fibrilación auricular y fallo cardíaco leve,geriatría,2026-09-25,4,1,0,1,0,1,1,0,1
+20,72,f,fibrilación auricular y fallo cardíaco leve,medicina interna,2025-12-30,5,1,1,1,0,1,1,1,1
+21,30,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-02-05,2,0,0,0,1,0,0,0,0
+22,30,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-09-01,2,0,0,0,1,0,0,0,0
+23,30,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-02-20,4,0,0,0,1,1,1,0,0
+24,30,f,trastorno depresivo mayor e insomnio,psiquiatría,2025-11-15,3,0,0,0,1,1,1,0,0
+25,87,f,fibrilación auricular y fallo cardíaco leve,medicina interna,2026-08-06,5,1,1,1,0,1,1,1,1
+26,87,f,fibrilación auricular y fallo cardíaco leve,geriatría,2026-04-14,4,1,0,1,1,1,1,0,1
+27,67,f,artrosis crónica de rodilla e hipertensión,medicina general,2026-08-05,5,0,1,1,0,0,1,1,1
+28,67,f,artrosis crónica de rodilla e hipertensión,neurología,2025-12-09,4,0,1,1,0,0,1,0,1
+29,67,f,artrosis crónica de rodilla e hipertensión,endocrinología,2025-12-03,3,0,0,1,0,0,1,0,1
+30,77,m,fibrilación auricular y fallo cardíaco leve,cardiología,2026-08-28,3,1,0,1,0,1,1,0,1
+31,77,m,fibrilación auricular y fallo cardíaco leve,medicina interna,2026-05-26,4,1,1,1,0,1,1,0,1
+32,74,m,insuficiencia cardíaca congestiva (nyha iii),neumología,2025-11-21,5,0,0,1,0,1,1,1,1
+33,74,m,insuficiencia cardíaca congestiva (nyha iii),reumatología,2025-10-23,5,0,1,1,0,1,1,1,1
+34,74,m,insuficiencia cardíaca congestiva (nyha iii),psiquiatría,2026-07-20,6,0,0,1,1,1,1,1,1
+35,89,f,fibrilación auricular y fallo cardíaco leve,geriatría,2026-05-01,3,1,0,1,0,1,1,0,1
+36,89,f,fibrilación auricular y fallo cardíaco leve,medicina interna,2026-03-18,3,1,0,1,0,1,1,0,1
+37,31,m,ninguna (control preventivo),atención primaria / familia,2026-04-28,1,0,0,0,0,0,0,0,0
+38,31,m,ninguna (control preventivo),cardiología,2026-07-28,1,0,0,0,0,0,0,0,0
+39,70,f,insuficiencia cardíaca congestiva (nyha iii),geriatría,2026-06-03,4,0,0,1,0,1,1,0,1
+40,70,f,insuficiencia cardíaca congestiva (nyha iii),atención primaria / familia,2026-05-01,4,0,0,1,0,1,1,0,1
+41,70,f,insuficiencia cardíaca congestiva (nyha iii),psiquiatría,2026-01-18,5,0,0,1,0,1,1,1,1
+42,58,m,epoc y asma bronquial,atención primaria / familia,2026-03-21,4,0,0,0,1,0,1,0,0
+43,58,m,epoc y asma bronquial,neumología,2026-04-11,4,0,0,0,0,0,1,0,0
+44,80,m,artrosis crónica de rodilla e hipertensión,psiquiatría,2025-10-29,4,0,1,1,0,1,1,0,1
+45,80,m,artrosis crónica de rodilla e hipertensión,geriatría,2026-03-02,3,0,0,1,0,0,1,0,1
+46,80,m,artrosis crónica de rodilla e hipertensión,endocrinología,2026-03-16,4,0,1,1,0,1,1,0,1
+47,80,m,artrosis crónica de rodilla e hipertensión,endocrinología,2026-07-01,4,0,1,1,0,0,1,0,1
+48,36,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2025-12-31,2,0,0,0,1,0,0,0,0
+49,36,f,trastorno depresivo mayor e insomnio,psiquiatría,2025-11-30,3,0,1,0,1,0,1,0,0
+50,36,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-04-18,3,0,0,0,1,1,1,0,0
+51,55,m,trastorno depresivo mayor e insomnio,psiquiatría,2026-01-25,3,0,1,0,1,0,1,0,0
+52,55,m,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-02-08,4,0,0,0,1,1,1,0,0
+53,55,m,trastorno depresivo mayor e insomnio,psiquiatría,2026-04-28,3,0,0,0,1,0,1,0,0
+54,21,f,ninguna (control preventivo),endocrinología,2025-12-09,1,0,0,0,0,0,0,0,0
+55,21,f,ninguna (control preventivo),urgencias hospitalarias,2025-12-24,1,0,1,0,0,0,0,0,0
+56,21,f,ninguna (control preventivo),cardiología,2025-10-29,1,0,0,0,0,0,0,0,0
+57,73,m,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2025-10-21,5,0,0,1,0,1,1,1,1
+58,73,m,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2025-11-07,6,0,0,1,0,1,1,1,1
+59,73,m,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-07-13,5,0,0,1,0,0,1,1,1
+60,73,m,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-03-28,5,0,0,1,1,0,1,1,1
+61,69,f,epoc y asma bronquial,neumología,2026-08-13,4,0,0,0,0,0,1,0,1
+62,69,f,epoc y asma bronquial,atención primaria / familia,2026-03-11,3,0,0,0,0,0,1,0,1
+63,69,f,epoc y asma bronquial,atención primaria / familia,2026-02-09,3,0,0,0,0,0,1,0,1
+64,69,f,epoc y asma bronquial,neumología,2026-01-16,4,0,1,0,0,0,1,0,1
+65,71,f,"cardiopatía isquémica, hta e hipercolesterolemia",medicina interna,2026-05-01,6,1,0,1,0,1,1,1,1
+66,71,f,"cardiopatía isquémica, hta e hipercolesterolemia",geriatría,2025-10-27,5,1,0,1,1,0,1,1,1
+67,71,f,"cardiopatía isquémica, hta e hipercolesterolemia",geriatría,2026-05-19,5,1,0,1,0,0,1,1,1
+68,55,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-06-24,3,0,0,0,1,0,1,0,0
+69,55,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-05-21,3,0,1,0,1,0,1,0,0
+70,55,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-03-20,2,0,0,0,1,0,0,0,0
+71,55,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-05-13,4,0,0,1,1,0,1,0,0
+72,68,m,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-05-30,5,0,0,1,1,0,1,1,1
+73,68,m,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-05-23,6,0,1,1,1,0,1,1,1
+74,68,m,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-06-08,6,0,1,1,0,0,1,1,1
+75,68,m,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-09-12,5,0,0,1,0,0,1,1,1
+76,69,m,artrosis crónica de rodilla e hipertensión,medicina interna,2026-07-30,3,0,0,1,0,0,1,0,1
+77,69,m,artrosis crónica de rodilla e hipertensión,reumatología,2026-07-20,4,0,0,1,0,0,1,0,1
+78,69,m,artrosis crónica de rodilla e hipertensión,urgencias hospitalarias,2026-06-28,5,0,1,1,0,1,1,1,1
+79,69,m,artrosis crónica de rodilla e hipertensión,neurología,2025-11-09,3,0,0,1,0,0,1,0,1
+80,78,f,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2026-07-11,5,1,1,1,0,0,1,1,1
+81,78,f,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2026-03-19,5,1,0,1,0,0,1,1,1
+82,43,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-09-19,4,0,0,0,1,0,1,0,0
+83,43,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-05-16,2,0,0,0,1,0,0,0,0
+84,43,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-01-29,2,0,0,0,1,0,0,0,0
+85,85,m,fibrilación auricular y fallo cardíaco leve,geriatría,2026-08-12,4,1,0,1,0,1,1,0,1
+86,85,m,fibrilación auricular y fallo cardíaco leve,cardiología,2026-07-05,3,1,0,1,0,1,1,0,1
+87,73,m,"diabetes tipo 2, hta y dislipidemia",endocrinología,2025-10-28,5,0,0,1,0,0,1,1,1
+88,73,m,"diabetes tipo 2, hta y dislipidemia",medicina interna,2026-03-15,5,0,1,1,0,0,1,1,1
+89,73,m,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-08-21,4,0,0,1,0,0,1,0,1
+90,73,m,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-06-03,5,0,0,1,1,0,1,1,1
+91,56,f,epoc y asma bronquial,urgencias hospitalarias,2026-04-23,5,0,0,0,0,0,1,1,0
+92,56,f,epoc y asma bronquial,neumología,2025-10-19,4,0,1,0,0,0,1,0,0
+93,56,f,epoc y asma bronquial,urgencias hospitalarias,2026-07-19,4,0,0,0,0,0,1,0,0
+94,83,m,insuficiencia cardíaca congestiva (nyha iii),medicina general,2026-08-09,5,0,0,1,1,1,1,1,1
+95,83,m,insuficiencia cardíaca congestiva (nyha iii),atención primaria / familia,2026-06-17,4,0,0,1,0,1,1,0,1
+96,83,m,insuficiencia cardíaca congestiva (nyha iii),medicina interna,2026-02-18,5,0,0,1,1,1,1,1,1
+97,83,m,insuficiencia cardíaca congestiva (nyha iii),neumología,2026-02-09,4,0,0,1,0,1,1,0,1
+98,80,f,fibrilación auricular y fallo cardíaco leve,cardiología,2025-10-25,4,1,0,1,0,1,1,0,1
+99,80,f,fibrilación auricular y fallo cardíaco leve,cardiología,2026-08-30,4,1,0,1,0,1,1,0,1
+100,65,m,artrosis crónica de rodilla e hipertensión,neumología,2025-12-19,4,0,0,1,0,0,1,0,1
+101,65,m,artrosis crónica de rodilla e hipertensión,cardiología,2026-02-24,3,0,0,1,0,0,1,0,1
+102,71,m,fibrilación auricular y fallo cardíaco leve,urgencias hospitalarias,2026-01-20,3,1,0,1,0,1,1,0,1
+103,71,m,fibrilación auricular y fallo cardíaco leve,urgencias hospitalarias,2026-01-19,4,1,1,1,0,1,1,0,1
+104,59,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-05-04,4,0,1,0,1,0,1,0,0
+105,59,f,trastorno depresivo mayor e insomnio,psiquiatría,2025-12-16,3,0,0,0,1,0,1,0,0
+106,59,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-01-04,3,0,0,1,1,0,1,0,0
+107,59,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-09-22,4,0,0,1,1,0,1,0,0
+108,26,m,ninguna (control preventivo),psiquiatría,2026-03-27,1,0,0,0,0,0,0,0,0
+109,26,m,ninguna (control preventivo),medicina general,2025-10-24,1,0,1,0,0,0,0,0,0
+110,26,m,ninguna (control preventivo),cardiología,2026-04-13,1,0,0,0,0,0,0,0,0
+111,73,f,fibrilación auricular y fallo cardíaco leve,cardiología,2026-06-16,3,1,0,1,0,1,1,0,1
+112,73,f,fibrilación auricular y fallo cardíaco leve,urgencias hospitalarias,2026-02-13,5,1,0,1,0,1,1,1,1
+113,42,f,ninguna (control preventivo),urgencias hospitalarias,2026-07-21,1,0,0,0,0,0,0,0,0
+114,42,f,ninguna (control preventivo),medicina general,2026-09-22,1,0,0,0,0,0,0,0,0
+115,42,f,ninguna (control preventivo),atención primaria / familia,2026-09-30,1,0,1,0,0,0,0,0,0
+116,73,m,epoc y asma bronquial,atención primaria / familia,2025-12-06,4,0,1,0,0,0,1,0,1
+117,73,m,epoc y asma bronquial,urgencias hospitalarias,2026-03-17,4,0,0,0,1,0,1,0,1
+118,73,m,epoc y asma bronquial,neumología,2026-09-10,4,0,0,0,0,0,1,0,1
+119,71,f,artrosis crónica de rodilla e hipertensión,endocrinología,2025-12-18,4,0,0,1,0,0,1,0,1
+120,71,f,artrosis crónica de rodilla e hipertensión,atención primaria / familia,2026-04-27,4,0,1,1,0,0,1,0,1
+121,71,f,artrosis crónica de rodilla e hipertensión,atención primaria / familia,2026-01-15,5,0,0,1,1,0,1,1,1
+122,71,f,artrosis crónica de rodilla e hipertensión,medicina general,2026-07-11,4,0,0,1,0,0,1,0,1
+123,57,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2025-11-13,2,0,0,0,1,0,0,0,0
+124,57,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-03-09,4,0,0,0,1,1,1,0,0
+125,57,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-02-08,2,0,0,0,1,0,0,0,0
+126,71,m,fibrilación auricular y fallo cardíaco leve,urgencias hospitalarias,2026-07-27,3,1,0,1,0,1,1,0,1
+127,71,m,fibrilación auricular y fallo cardíaco leve,medicina interna,2026-03-09,5,1,1,1,0,1,1,1,1
+128,71,m,fibrilación auricular y fallo cardíaco leve,geriatría,2026-02-20,4,1,0,1,0,1,1,0,1
+129,71,m,fibrilación auricular y fallo cardíaco leve,geriatría,2026-09-12,4,1,0,1,0,1,1,0,1
+130,65,m,epoc y asma bronquial,atención primaria / familia,2026-07-04,3,0,0,0,0,0,1,0,1
+131,65,m,epoc y asma bronquial,neumología,2026-02-05,3,0,0,0,0,0,1,0,1
+132,64,f,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-06-22,5,0,0,1,0,1,1,1,0
+133,64,f,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-06-06,5,0,0,1,1,0,1,1,0
+134,55,m,trastorno depresivo mayor e insomnio,atención primaria / familia,2025-12-30,2,0,0,0,1,0,0,0,0
+135,55,m,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-01-08,3,0,0,0,1,0,1,0,0
+136,66,f,artrosis crónica de rodilla e hipertensión,cardiología,2026-02-12,3,0,0,1,0,0,1,0,1
+137,66,f,artrosis crónica de rodilla e hipertensión,atención primaria / familia,2026-04-28,5,0,1,1,0,0,1,1,1
+138,66,f,artrosis crónica de rodilla e hipertensión,medicina interna,2026-07-26,4,0,0,1,0,0,1,0,1
+139,86,m,"cardiopatía isquémica, hta e hipercolesterolemia",medicina interna,2026-05-10,5,1,0,1,1,0,1,1,1
+140,86,m,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2026-06-05,6,1,1,1,0,1,1,1,1
+141,86,m,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2025-11-14,5,1,0,1,0,0,1,1,1
+142,84,f,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2026-07-29,5,1,0,1,0,0,1,1,1
+143,84,f,"cardiopatía isquémica, hta e hipercolesterolemia",cardiología,2026-09-08,5,1,1,1,0,0,1,1,1
+144,77,m,fibrilación auricular y fallo cardíaco leve,medicina interna,2026-03-11,4,1,1,1,0,1,1,0,1
+145,77,m,fibrilación auricular y fallo cardíaco leve,medicina interna,2026-10-04,5,1,0,1,1,1,1,1,1
+146,70,f,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2025-11-05,5,1,0,1,0,0,1,1,1
+147,70,f,"cardiopatía isquémica, hta e hipercolesterolemia",cardiología,2026-10-02,5,1,0,1,0,0,1,1,1
+148,70,f,"cardiopatía isquémica, hta e hipercolesterolemia",cardiología,2026-05-15,5,1,0,1,0,0,1,1,1
+149,77,f,insuficiencia cardíaca congestiva (nyha iii),cardiología,2026-08-15,5,0,0,1,1,1,1,1,1
+150,77,f,insuficiencia cardíaca congestiva (nyha iii),endocrinología,2026-06-01,5,0,0,1,0,1,1,1,1
+151,53,m,trastorno depresivo mayor e insomnio,psiquiatría,2025-12-23,2,0,0,0,1,0,0,0,0
+152,53,m,trastorno depresivo mayor e insomnio,psiquiatría,2025-10-23,3,0,0,0,1,0,1,0,0
+153,53,m,trastorno depresivo mayor e insomnio,psiquiatría,2026-09-22,3,0,0,0,1,0,1,0,0
+154,71,m,insuficiencia cardíaca congestiva (nyha iii),medicina interna,2025-11-16,4,0,0,1,0,1,1,0,1
+155,71,m,insuficiencia cardíaca congestiva (nyha iii),endocrinología,2025-11-12,5,0,0,1,0,1,1,1,1
+156,72,m,fibrilación auricular y fallo cardíaco leve,medicina interna,2026-09-17,4,1,0,1,0,1,1,0,1
+157,72,m,fibrilación auricular y fallo cardíaco leve,urgencias hospitalarias,2025-12-22,4,1,1,1,0,1,1,0,1
+158,72,m,fibrilación auricular y fallo cardíaco leve,cardiología,2026-05-18,5,1,1,1,0,1,1,1,1
+159,72,m,fibrilación auricular y fallo cardíaco leve,medicina interna,2025-12-12,3,1,0,1,0,1,1,0,1
+160,71,m,insuficiencia cardíaca congestiva (nyha iii),urgencias hospitalarias,2026-08-30,5,0,0,1,1,1,1,1,1
+161,71,m,insuficiencia cardíaca congestiva (nyha iii),medicina general,2026-03-23,5,0,1,1,0,1,1,1,1
+162,71,m,insuficiencia cardíaca congestiva (nyha iii),medicina interna,2025-10-21,5,0,0,1,0,1,1,1,1
+163,36,m,ninguna (control preventivo),reumatología,2026-08-19,1,0,1,0,0,0,0,0,0
+164,36,m,ninguna (control preventivo),neurología,2025-11-28,1,0,0,0,0,0,0,0,0
+165,34,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-05-22,3,0,0,0,1,0,1,0,0
+166,34,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-03-30,3,0,0,0,1,0,1,0,0
+167,34,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-08-26,2,0,0,0,1,0,0,0,0
+168,34,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-08-27,3,0,0,0,1,0,1,0,0
+169,60,m,"diabetes tipo 2, hta y dislipidemia",medicina interna,2026-03-23,6,0,1,1,0,1,1,1,0
+170,60,m,"diabetes tipo 2, hta y dislipidemia",medicina interna,2026-02-23,5,0,1,1,0,1,1,1,0
+171,73,f,artrosis crónica de rodilla e hipertensión,psiquiatría,2026-03-02,4,0,0,1,0,0,1,0,1
+172,73,f,artrosis crónica de rodilla e hipertensión,cardiología,2026-09-25,4,0,1,1,0,0,1,0,1
+173,76,f,epoc y asma bronquial,neumología,2026-03-25,4,0,0,0,0,0,1,0,1
+174,76,f,epoc y asma bronquial,neumología,2025-12-26,4,0,1,0,0,0,1,0,1
+175,76,f,epoc y asma bronquial,neumología,2026-07-14,4,0,0,0,0,0,1,0,1
+176,72,f,"diabetes tipo 2, hta y dislipidemia",medicina interna,2026-07-15,5,0,0,1,0,0,1,1,1
+177,72,f,"diabetes tipo 2, hta y dislipidemia",medicina interna,2026-08-30,5,0,0,1,1,0,1,1,1
+178,67,f,epoc y asma bronquial,atención primaria / familia,2025-12-08,5,0,1,0,0,0,1,1,1
+179,67,f,epoc y asma bronquial,urgencias hospitalarias,2026-03-20,3,0,0,0,0,0,1,0,1
+180,67,f,epoc y asma bronquial,urgencias hospitalarias,2026-04-23,4,0,0,0,0,0,1,0,1
+181,79,m,"cardiopatía isquémica, hta e hipercolesterolemia",medicina interna,2025-12-08,5,1,0,1,0,0,1,1,1
+182,79,m,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2026-06-28,5,1,0,1,0,0,1,1,1
+183,79,m,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2026-05-12,4,1,0,1,0,0,1,0,1
+184,79,m,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2026-04-25,5,1,0,1,0,0,1,1,1
+185,51,m,trastorno depresivo mayor e insomnio,psiquiatría,2025-12-24,4,0,0,0,1,1,1,0,0
+186,51,m,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-09-25,2,0,0,0,1,0,0,0,0
+187,68,m,artrosis crónica de rodilla e hipertensión,cardiología,2025-10-19,3,0,0,1,0,0,1,0,1
+188,68,m,artrosis crónica de rodilla e hipertensión,medicina general,2026-03-13,4,0,1,1,0,0,1,0,1
+189,68,m,artrosis crónica de rodilla e hipertensión,medicina general,2026-06-01,4,0,0,1,0,0,1,0,1
+190,59,f,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-02-21,5,0,0,1,0,0,1,1,0
+191,59,f,"diabetes tipo 2, hta y dislipidemia",medicina interna,2025-10-19,5,0,0,1,0,0,1,1,0
+192,73,m,"cardiopatía isquémica, hta e hipercolesterolemia",cardiología,2026-01-07,5,1,0,1,1,0,1,1,1
+193,73,m,"cardiopatía isquémica, hta e hipercolesterolemia",medicina interna,2026-04-10,5,1,1,1,0,0,1,1,1
+194,73,m,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2025-11-12,5,1,0,1,0,1,1,1,1
+195,73,m,"cardiopatía isquémica, hta e hipercolesterolemia",cardiología,2026-08-15,5,1,0,1,1,0,1,1,1
+196,38,f,trastorno depresivo mayor e insomnio,psiquiatría,2025-12-27,3,0,0,0,1,0,1,0,0
+197,38,f,trastorno depresivo mayor e insomnio,psiquiatría,2025-10-26,3,0,1,0,1,1,1,0,0
+198,38,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-05-10,3,0,1,0,1,0,1,0,0
+199,38,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-04-13,3,0,0,0,1,0,1,0,0
+200,71,m,artrosis crónica de rodilla e hipertensión,psiquiatría,2026-04-13,3,0,0,1,0,0,1,0,1
+201,71,m,artrosis crónica de rodilla e hipertensión,cardiología,2026-04-28,4,0,0,1,0,0,1,0,1
+202,71,m,artrosis crónica de rodilla e hipertensión,endocrinología,2026-09-27,4,0,1,1,0,0,1,0,1
+203,65,f,artrosis crónica de rodilla e hipertensión,neumología,2026-06-06,4,0,1,1,0,0,1,0,1
+204,65,f,artrosis crónica de rodilla e hipertensión,psiquiatría,2026-03-04,4,0,0,1,0,0,1,0,1
+205,65,f,artrosis crónica de rodilla e hipertensión,medicina general,2026-07-05,5,0,0,1,1,0,1,1,1
+206,65,f,artrosis crónica de rodilla e hipertensión,psiquiatría,2026-06-29,5,0,1,1,0,0,1,1,1
+207,78,m,fibrilación auricular y fallo cardíaco leve,cardiología,2026-05-19,4,1,0,1,0,1,1,0,1
+208,78,m,fibrilación auricular y fallo cardíaco leve,geriatría,2026-07-05,5,1,0,1,0,1,1,1,1
+209,69,f,insuficiencia cardíaca congestiva (nyha iii),endocrinología,2025-11-15,6,0,1,1,0,1,1,1,1
+210,69,f,insuficiencia cardíaca congestiva (nyha iii),endocrinología,2026-04-13,4,0,0,1,0,1,1,0,1
+211,69,f,insuficiencia cardíaca congestiva (nyha iii),medicina interna,2025-10-29,4,0,0,1,0,1,1,0,1
+212,69,f,insuficiencia cardíaca congestiva (nyha iii),cardiología,2025-12-10,6,0,0,1,0,1,1,1,1
+213,30,m,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-07-07,3,0,0,0,1,0,1,0,0
+214,30,m,trastorno depresivo mayor e insomnio,psiquiatría,2025-12-07,4,0,0,0,1,1,1,0,0
+215,82,m,insuficiencia cardíaca congestiva (nyha iii),geriatría,2025-11-12,6,0,1,1,0,1,1,1,1
+216,82,m,insuficiencia cardíaca congestiva (nyha iii),psiquiatría,2026-04-30,6,0,1,1,0,1,1,1,1
+217,82,m,insuficiencia cardíaca congestiva (nyha iii),geriatría,2026-02-02,5,0,0,1,0,1,1,1,1
+218,82,m,insuficiencia cardíaca congestiva (nyha iii),medicina general,2026-01-23,5,0,1,1,0,1,1,1,1
+219,30,m,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-02-23,4,0,1,0,1,0,1,0,0
+220,30,m,trastorno depresivo mayor e insomnio,psiquiatría,2026-05-12,3,0,0,0,1,0,1,0,0
+221,30,m,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-02-16,3,0,1,0,1,0,1,0,0
+222,30,m,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-05-24,4,0,0,1,1,0,1,0,0
+223,76,f,artrosis crónica de rodilla e hipertensión,reumatología,2026-06-19,4,0,0,1,0,0,1,0,1
+224,76,f,artrosis crónica de rodilla e hipertensión,urgencias hospitalarias,2026-06-04,4,0,0,1,0,0,1,0,1
+225,76,f,artrosis crónica de rodilla e hipertensión,cardiología,2026-04-13,4,0,1,1,0,0,1,0,1
+226,76,f,artrosis crónica de rodilla e hipertensión,atención primaria / familia,2026-06-09,3,0,0,1,0,0,1,0,1
+227,72,f,insuficiencia cardíaca congestiva (nyha iii),medicina general,2025-11-30,6,0,1,1,0,1,1,1,1
+228,72,f,insuficiencia cardíaca congestiva (nyha iii),medicina interna,2026-06-25,6,0,0,1,1,1,1,1,1
+229,72,f,insuficiencia cardíaca congestiva (nyha iii),endocrinología,2026-07-14,5,0,0,1,1,1,1,1,1
+230,81,f,insuficiencia cardíaca congestiva (nyha iii),medicina general,2026-01-18,4,0,0,1,0,1,1,0,1
+231,81,f,insuficiencia cardíaca congestiva (nyha iii),urgencias hospitalarias,2026-09-08,5,0,1,1,0,1,1,1,1
+232,81,f,insuficiencia cardíaca congestiva (nyha iii),geriatría,2026-06-03,4,0,0,1,0,1,1,0,1
+233,71,f,epoc y asma bronquial,urgencias hospitalarias,2026-03-21,4,0,1,0,0,0,1,0,1
+234,71,f,epoc y asma bronquial,urgencias hospitalarias,2026-03-10,4,0,1,0,0,0,1,0,1
+235,71,f,epoc y asma bronquial,urgencias hospitalarias,2026-08-22,4,0,0,0,0,0,1,0,1
+236,71,f,epoc y asma bronquial,urgencias hospitalarias,2026-04-03,3,0,0,0,0,0,1,0,1
+237,53,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-08-22,3,0,0,0,1,0,1,0,0
+238,53,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-09-06,3,0,0,0,1,0,1,0,0
+239,75,m,epoc y asma bronquial,urgencias hospitalarias,2026-05-24,3,0,0,0,0,0,1,0,1
+240,75,m,epoc y asma bronquial,neumología,2025-12-17,4,0,0,0,0,0,1,0,1
+241,75,m,epoc y asma bronquial,neumología,2025-10-24,4,0,1,0,0,0,1,0,1
+242,81,f,artrosis crónica de rodilla e hipertensión,cardiología,2026-09-30,4,0,0,1,0,1,1,0,1
+243,81,f,artrosis crónica de rodilla e hipertensión,reumatología,2026-10-08,3,0,0,1,0,0,1,0,1
+244,81,f,artrosis crónica de rodilla e hipertensión,urgencias hospitalarias,2025-11-10,5,0,0,1,0,0,1,1,1
+245,60,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-08-27,4,0,1,1,1,0,1,0,0
+246,60,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2025-11-22,2,0,0,0,1,0,0,0,0
+247,60,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-03-03,3,0,0,1,1,0,1,0,0
+248,71,f,artrosis crónica de rodilla e hipertensión,neurología,2026-08-02,4,0,1,1,0,0,1,0,1
+249,71,f,artrosis crónica de rodilla e hipertensión,medicina interna,2026-10-04,4,0,1,1,0,0,1,0,1
+250,38,m,ninguna (control preventivo),geriatría,2025-10-18,1,0,0,0,1,0,0,0,0
+251,38,m,ninguna (control preventivo),cardiología,2026-08-17,1,0,0,0,0,0,0,0,0
+252,38,m,ninguna (control preventivo),medicina general,2026-08-01,1,0,1,0,0,0,0,0,0
+253,77,m,artrosis crónica de rodilla e hipertensión,neurología,2026-10-04,4,0,0,1,0,0,1,0,1
+254,77,m,artrosis crónica de rodilla e hipertensión,medicina general,2026-06-21,3,0,0,1,0,0,1,0,1
+255,77,m,artrosis crónica de rodilla e hipertensión,medicina general,2025-11-27,5,0,1,1,1,1,1,1,1
+256,77,m,artrosis crónica de rodilla e hipertensión,cardiología,2026-07-29,4,0,0,1,0,0,1,0,1
+257,71,f,"cardiopatía isquémica, hta e hipercolesterolemia",medicina interna,2026-04-30,6,1,1,1,1,0,1,1,1
+258,71,f,"cardiopatía isquémica, hta e hipercolesterolemia",geriatría,2025-12-05,4,1,0,1,0,0,1,0,1
+259,71,f,"cardiopatía isquémica, hta e hipercolesterolemia",geriatría,2025-11-05,5,1,0,1,0,0,1,1,1
+260,20,f,ninguna (control preventivo),urgencias hospitalarias,2026-03-22,1,0,0,0,0,0,0,0,0
+261,20,f,ninguna (control preventivo),psiquiatría,2026-06-08,1,0,0,0,1,0,0,0,0
+262,20,f,ninguna (control preventivo),cardiología,2025-12-08,1,0,1,0,0,0,0,0,0
+263,20,f,ninguna (control preventivo),geriatría,2026-04-29,1,0,0,0,0,0,0,0,0
+264,66,m,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-01-02,5,0,0,1,0,1,1,1,1
+265,66,m,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-09-01,5,0,1,1,0,1,1,1,1
+266,66,m,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-09-18,4,0,0,1,0,0,1,0,1
+267,76,f,epoc y asma bronquial,atención primaria / familia,2025-11-21,4,0,0,0,0,0,1,0,1
+268,76,f,epoc y asma bronquial,neumología,2026-03-17,3,0,0,0,0,0,1,0,1
+269,76,f,epoc y asma bronquial,neumología,2026-05-19,3,0,0,0,0,0,1,0,1
+270,27,f,ninguna (control preventivo),endocrinología,2026-01-07,1,0,1,0,0,0,0,0,0
+271,27,f,ninguna (control preventivo),medicina general,2025-11-10,1,0,0,0,0,0,0,0,0
+272,39,m,ninguna (control preventivo),medicina interna,2026-06-08,1,0,0,0,0,0,0,0,0
+273,39,m,ninguna (control preventivo),neurología,2025-11-29,1,0,1,0,0,0,0,0,0
+274,39,m,ninguna (control preventivo),cardiología,2026-07-11,1,0,1,0,0,0,0,0,0
+275,39,m,ninguna (control preventivo),psiquiatría,2026-07-17,1,0,0,0,0,0,0,0,0
+276,43,m,trastorno depresivo mayor e insomnio,psiquiatría,2026-05-29,3,0,0,0,1,0,1,0,0
+277,43,m,trastorno depresivo mayor e insomnio,psiquiatría,2026-05-24,3,0,0,1,1,0,1,0,0
+278,43,m,trastorno depresivo mayor e insomnio,psiquiatría,2026-05-22,3,0,0,0,1,0,1,0,0
+279,43,m,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-01-27,3,0,1,0,1,1,1,0,0
+280,74,f,fibrilación auricular y fallo cardíaco leve,geriatría,2026-07-15,5,1,0,1,1,1,1,1,1
+281,74,f,fibrilación auricular y fallo cardíaco leve,cardiología,2025-10-28,5,1,1,1,0,1,1,1,1
+282,74,f,fibrilación auricular y fallo cardíaco leve,cardiología,2026-06-05,4,1,0,1,0,1,1,0,1
+283,74,f,fibrilación auricular y fallo cardíaco leve,cardiología,2026-07-09,4,1,0,1,0,1,1,0,1
+284,67,m,artrosis crónica de rodilla e hipertensión,endocrinología,2026-06-16,3,0,0,1,0,0,1,0,1
+285,67,m,artrosis crónica de rodilla e hipertensión,neurología,2026-08-30,4,0,0,1,0,0,1,0,1
+286,67,m,artrosis crónica de rodilla e hipertensión,geriatría,2026-09-12,4,0,0,1,0,0,1,0,1
+287,32,f,ninguna (control preventivo),psiquiatría,2026-09-03,1,0,0,0,0,0,0,0,0
+288,32,f,ninguna (control preventivo),cardiología,2026-04-24,1,0,1,0,0,0,0,0,0
+289,32,f,ninguna (control preventivo),neurología,2026-05-12,1,0,0,0,0,0,0,0,0
+290,86,m,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2026-04-03,4,1,0,1,0,0,1,0,1
+291,86,m,"cardiopatía isquémica, hta e hipercolesterolemia",medicina interna,2026-01-02,6,1,0,1,1,0,1,1,1
+292,86,m,"cardiopatía isquémica, hta e hipercolesterolemia",cardiología,2026-04-14,5,1,0,1,0,1,1,1,1
+293,52,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-05-04,3,0,0,0,1,1,1,0,0
+294,52,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-09-08,3,0,1,0,1,0,1,0,0
+295,52,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-01-15,2,0,0,0,1,0,0,0,0
+296,52,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-08-26,3,0,1,0,1,0,1,0,0
+297,80,f,artrosis crónica de rodilla e hipertensión,neurología,2025-12-09,4,0,1,1,0,0,1,0,1
+298,80,f,artrosis crónica de rodilla e hipertensión,urgencias hospitalarias,2026-06-09,4,0,0,1,0,0,1,0,1
+299,80,m,"cardiopatía isquémica, hta e hipercolesterolemia",geriatría,2025-10-15,6,1,1,1,0,1,1,1,1
+300,80,m,"cardiopatía isquémica, hta e hipercolesterolemia",cardiología,2026-07-31,5,1,1,1,0,0,1,1,1
+301,80,m,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2026-05-01,5,1,0,1,0,0,1,1,1
+302,23,f,ninguna (control preventivo),urgencias hospitalarias,2026-02-19,1,0,0,0,0,0,0,0,0
+303,23,f,ninguna (control preventivo),medicina general,2026-07-20,1,0,0,0,0,0,0,0,0
+304,70,m,"cardiopatía isquémica, hta e hipercolesterolemia",geriatría,2026-06-20,6,1,0,1,0,1,1,1,1
+305,70,m,"cardiopatía isquémica, hta e hipercolesterolemia",cardiología,2026-03-20,5,1,0,1,0,0,1,1,1
+306,76,f,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2026-09-23,4,1,0,1,0,0,1,0,1
+307,76,f,"cardiopatía isquémica, hta e hipercolesterolemia",medicina interna,2025-12-31,5,1,1,1,0,1,1,1,1
+308,79,f,insuficiencia cardíaca congestiva (nyha iii),medicina interna,2026-08-07,5,0,0,1,0,1,1,1,1
+309,79,f,insuficiencia cardíaca congestiva (nyha iii),atención primaria / familia,2026-08-03,5,0,1,1,0,1,1,1,1
+310,85,f,fibrilación auricular y fallo cardíaco leve,geriatría,2025-12-12,4,1,1,1,0,1,1,0,1
+311,85,f,fibrilación auricular y fallo cardíaco leve,urgencias hospitalarias,2026-06-29,4,1,0,1,0,1,1,0,1
+312,85,f,fibrilación auricular y fallo cardíaco leve,cardiología,2026-08-07,4,1,0,1,1,1,1,0,1
+313,85,f,fibrilación auricular y fallo cardíaco leve,urgencias hospitalarias,2026-03-01,4,1,0,1,0,1,1,0,1
+314,76,m,insuficiencia cardíaca congestiva (nyha iii),atención primaria / familia,2026-04-10,4,0,0,1,0,1,1,0,1
+315,76,m,insuficiencia cardíaca congestiva (nyha iii),medicina interna,2026-07-24,6,0,0,1,0,1,1,1,1
+316,71,m,artrosis crónica de rodilla e hipertensión,neumología,2026-03-12,4,0,1,1,0,0,1,0,1
+317,71,m,artrosis crónica de rodilla e hipertensión,atención primaria / familia,2026-03-08,4,0,0,1,0,0,1,0,1
+318,71,m,artrosis crónica de rodilla e hipertensión,neumología,2025-11-20,3,0,0,1,0,0,1,0,1
+319,67,m,"diabetes tipo 2, hta y dislipidemia",medicina interna,2026-04-08,5,0,0,1,0,1,1,1,1
+320,67,m,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2025-12-23,6,0,0,1,0,1,1,1,1
+321,67,m,"diabetes tipo 2, hta y dislipidemia",endocrinología,2025-12-07,5,0,0,1,0,0,1,1,1
+322,67,m,"diabetes tipo 2, hta y dislipidemia",medicina interna,2026-09-09,5,0,0,1,0,0,1,1,1
+323,51,m,trastorno depresivo mayor e insomnio,psiquiatría,2026-07-19,3,0,0,0,1,1,1,0,0
+324,51,m,trastorno depresivo mayor e insomnio,psiquiatría,2026-09-10,3,0,0,0,1,0,1,0,0
+325,61,m,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-07-10,5,0,0,1,0,0,1,1,0
+326,61,m,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-04-08,5,0,0,1,0,0,1,1,0
+327,62,m,epoc y asma bronquial,neumología,2025-12-24,4,0,0,0,1,0,1,0,0
+328,62,m,epoc y asma bronquial,atención primaria / familia,2026-01-29,5,0,1,0,0,0,1,1,0
+329,62,m,epoc y asma bronquial,atención primaria / familia,2026-06-11,3,0,0,0,0,0,1,0,0
+330,62,m,epoc y asma bronquial,atención primaria / familia,2026-04-22,4,0,1,0,0,0,1,0,0
+331,79,m,fibrilación auricular y fallo cardíaco leve,cardiología,2026-04-26,4,1,0,1,0,1,1,0,1
+332,79,m,fibrilación auricular y fallo cardíaco leve,cardiología,2026-07-28,3,1,0,1,0,1,1,0,1
+333,86,m,insuficiencia cardíaca congestiva (nyha iii),medicina interna,2026-03-31,5,0,1,1,0,1,1,1,1
+334,86,m,insuficiencia cardíaca congestiva (nyha iii),urgencias hospitalarias,2026-04-19,5,0,1,1,0,1,1,1,1
+335,69,f,insuficiencia cardíaca congestiva (nyha iii),psiquiatría,2025-11-15,5,0,1,1,0,1,1,1,1
+336,69,f,insuficiencia cardíaca congestiva (nyha iii),medicina interna,2025-12-25,4,0,0,1,0,1,1,0,1
+337,69,f,insuficiencia cardíaca congestiva (nyha iii),atención primaria / familia,2026-04-09,6,0,0,1,0,1,1,1,1
+338,61,f,epoc y asma bronquial,urgencias hospitalarias,2025-10-21,5,0,0,0,1,0,1,1,0
+339,61,f,epoc y asma bronquial,atención primaria / familia,2026-03-22,4,0,0,0,0,0,1,0,0
+340,61,f,epoc y asma bronquial,neumología,2025-11-29,4,0,1,0,0,0,1,0,0
+341,61,f,epoc y asma bronquial,urgencias hospitalarias,2026-07-28,3,0,0,0,0,0,1,0,0
+342,75,f,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-07-15,5,0,0,1,0,1,1,1,1
+343,75,f,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-02-22,5,0,0,1,1,0,1,1,1
+344,75,f,"diabetes tipo 2, hta y dislipidemia",medicina interna,2026-04-12,4,0,0,1,0,0,1,0,1
+345,32,f,ninguna (control preventivo),psiquiatría,2026-03-25,1,0,1,0,0,0,0,0,0
+346,32,f,ninguna (control preventivo),reumatología,2026-01-29,1,0,0,0,0,0,0,0,0
+347,56,f,trastorno depresivo mayor e insomnio,psiquiatría,2025-12-17,3,0,1,0,1,0,1,0,0
+348,56,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-09-21,3,0,0,0,1,0,1,0,0
+349,56,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-09-01,4,0,1,0,1,1,1,0,0
+350,60,m,epoc y asma bronquial,urgencias hospitalarias,2026-08-22,4,0,0,0,0,0,1,0,0
+351,60,m,epoc y asma bronquial,neumología,2025-10-13,4,0,1,0,0,0,1,0,0
+352,60,m,epoc y asma bronquial,neumología,2026-02-28,4,0,0,0,0,0,1,0,0
+353,60,m,epoc y asma bronquial,urgencias hospitalarias,2026-07-03,4,0,0,0,0,0,1,0,0
+354,25,m,ninguna (control preventivo),medicina general,2026-05-26,1,0,0,0,1,0,0,0,0
+355,25,m,ninguna (control preventivo),neurología,2026-03-21,1,0,0,0,0,0,0,0,0
+356,25,m,ninguna (control preventivo),medicina interna,2026-04-07,1,0,0,0,0,0,0,0,0
+357,25,m,ninguna (control preventivo),neurología,2025-11-22,1,0,1,0,0,0,0,0,0
+358,45,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-05-12,3,0,1,0,1,0,1,0,0
+359,45,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-03-19,3,0,1,0,1,0,1,0,0
+360,45,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2025-11-14,3,0,0,0,1,0,1,0,0
+361,45,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-02-22,3,0,0,0,1,0,1,0,0
+362,78,m,artrosis crónica de rodilla e hipertensión,medicina interna,2025-12-24,3,0,0,1,0,0,1,0,1
+363,78,m,artrosis crónica de rodilla e hipertensión,medicina general,2026-08-26,4,0,0,1,0,0,1,0,1
+364,78,m,artrosis crónica de rodilla e hipertensión,atención primaria / familia,2025-12-11,4,0,0,1,0,0,1,0,1
+365,33,f,ninguna (control preventivo),neumología,2026-03-08,1,0,0,0,0,0,0,0,0
+366,33,f,ninguna (control preventivo),psiquiatría,2026-06-10,1,0,0,0,0,0,0,0,0
+367,33,f,ninguna (control preventivo),neumología,2026-09-21,1,0,0,0,0,0,0,0,0
+368,33,f,ninguna (control preventivo),neurología,2025-10-27,1,0,0,0,0,0,0,0,0
+369,72,m,epoc y asma bronquial,neumología,2026-06-22,5,0,0,1,0,0,1,1,1
+370,72,m,epoc y asma bronquial,atención primaria / familia,2026-06-27,4,0,0,0,0,0,1,0,1
+371,36,m,ninguna (control preventivo),cardiología,2026-09-04,1,0,0,0,0,0,0,0,0
+372,36,m,ninguna (control preventivo),neumología,2026-05-20,2,0,0,0,1,0,0,0,0
+373,36,m,ninguna (control preventivo),neumología,2025-12-12,1,0,1,0,0,0,0,0,0
+374,36,m,ninguna (control preventivo),neurología,2026-07-25,1,0,0,0,0,0,0,0,0
+375,83,f,insuficiencia cardíaca congestiva (nyha iii),neurología,2026-08-15,4,0,0,1,0,1,1,0,1
+376,83,f,insuficiencia cardíaca congestiva (nyha iii),endocrinología,2026-01-07,4,0,0,1,0,1,1,0,1
+377,76,f,fibrilación auricular y fallo cardíaco leve,urgencias hospitalarias,2025-12-01,5,1,0,1,1,1,1,1,1
+378,76,f,fibrilación auricular y fallo cardíaco leve,urgencias hospitalarias,2025-12-01,4,1,0,1,0,1,1,0,1
+379,76,f,fibrilación auricular y fallo cardíaco leve,urgencias hospitalarias,2026-09-13,3,1,0,1,0,1,1,0,1
+380,76,f,fibrilación auricular y fallo cardíaco leve,geriatría,2026-09-28,4,1,0,1,0,1,1,0,1
+381,71,f,artrosis crónica de rodilla e hipertensión,medicina general,2025-10-17,5,0,0,1,0,0,1,1,1
+382,71,f,artrosis crónica de rodilla e hipertensión,endocrinología,2026-02-24,4,0,0,1,0,0,1,0,1
+383,71,f,artrosis crónica de rodilla e hipertensión,atención primaria / familia,2026-08-24,4,0,0,1,0,0,1,0,1
+384,34,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-01-17,2,0,0,0,1,0,0,0,0
+385,34,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-07-19,3,0,0,0,1,0,1,0,0
+386,34,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-01-13,3,0,0,0,1,0,1,0,0
+387,61,m,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-06-03,5,0,0,1,0,0,1,1,0
+388,61,m,"diabetes tipo 2, hta y dislipidemia",medicina interna,2026-05-21,4,0,0,1,0,0,1,0,0
+389,30,m,trastorno depresivo mayor e insomnio,psiquiatría,2026-08-06,3,0,0,0,1,0,1,0,0
+390,30,m,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-07-10,3,0,0,0,1,0,1,0,0
+391,30,m,trastorno depresivo mayor e insomnio,psiquiatría,2026-05-29,4,0,0,0,1,1,1,0,0
+392,30,m,trastorno depresivo mayor e insomnio,psiquiatría,2026-06-21,3,0,1,0,1,0,1,0,0
+393,22,m,ninguna (control preventivo),neumología,2026-03-13,1,0,0,0,0,0,0,0,0
+394,22,m,ninguna (control preventivo),medicina interna,2025-10-24,1,0,1,0,0,0,0,0,0
+395,22,m,ninguna (control preventivo),medicina interna,2025-12-05,1,0,0,0,0,0,0,0,0
+396,22,m,ninguna (control preventivo),medicina interna,2026-05-05,1,0,1,0,0,0,0,0,0
+397,33,m,ninguna (control preventivo),psiquiatría,2026-04-13,1,0,0,0,0,0,0,0,0
+398,33,m,ninguna (control preventivo),neurología,2026-01-15,2,0,1,0,0,0,0,0,0
+399,33,m,ninguna (control preventivo),medicina general,2025-12-25,1,0,0,0,0,0,0,0,0
+400,22,f,ninguna (control preventivo),cardiología,2026-02-04,1,0,0,0,0,0,0,0,0
+401,22,f,ninguna (control preventivo),urgencias hospitalarias,2026-05-20,1,0,1,0,0,0,0,0,0
+402,72,m,"cardiopatía isquémica, hta e hipercolesterolemia",medicina interna,2026-01-17,4,1,0,1,0,0,1,0,1
+403,72,m,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2025-12-05,6,1,1,1,0,0,1,1,1
+404,77,m,fibrilación auricular y fallo cardíaco leve,geriatría,2026-01-27,5,1,1,1,0,1,1,1,1
+405,77,m,fibrilación auricular y fallo cardíaco leve,medicina interna,2025-12-14,5,1,0,1,1,1,1,1,1
+406,77,m,fibrilación auricular y fallo cardíaco leve,urgencias hospitalarias,2025-11-16,3,1,0,1,0,1,1,0,1
+407,77,m,fibrilación auricular y fallo cardíaco leve,geriatría,2026-01-22,3,1,0,1,0,1,1,0,1
+408,81,m,artrosis crónica de rodilla e hipertensión,urgencias hospitalarias,2026-07-08,4,0,1,1,0,0,1,0,1
+409,81,m,artrosis crónica de rodilla e hipertensión,geriatría,2025-12-26,3,0,0,1,0,0,1,0,1
+410,81,m,artrosis crónica de rodilla e hipertensión,cardiología,2025-11-07,4,0,0,1,1,0,1,0,1
+411,81,m,artrosis crónica de rodilla e hipertensión,reumatología,2026-05-04,3,0,0,1,0,0,1,0,1
+412,59,f,epoc y asma bronquial,urgencias hospitalarias,2025-12-13,4,0,1,0,0,0,1,0,0
+413,59,f,epoc y asma bronquial,atención primaria / familia,2025-11-18,5,0,1,0,0,0,1,1,0
+414,59,f,epoc y asma bronquial,neumología,2026-01-25,3,0,0,0,0,0,1,0,0
+415,73,m,artrosis crónica de rodilla e hipertensión,medicina interna,2026-03-11,4,0,1,1,0,0,1,0,1
+416,73,m,artrosis crónica de rodilla e hipertensión,reumatología,2026-04-16,3,0,0,1,0,0,1,0,1
+417,73,m,artrosis crónica de rodilla e hipertensión,geriatría,2026-02-16,4,0,1,1,0,1,1,0,1
+418,75,m,fibrilación auricular y fallo cardíaco leve,medicina interna,2026-04-21,5,1,1,1,0,1,1,1,1
+419,75,m,fibrilación auricular y fallo cardíaco leve,medicina interna,2026-06-23,4,1,1,1,0,1,1,0,1
+420,75,m,fibrilación auricular y fallo cardíaco leve,medicina interna,2026-08-24,5,1,1,1,0,1,1,1,1
+421,28,m,ninguna (control preventivo),medicina interna,2026-03-26,1,0,0,0,1,0,0,0,0
+422,28,m,ninguna (control preventivo),endocrinología,2026-10-01,1,0,0,0,0,0,0,0,0
+423,28,m,ninguna (control preventivo),medicina interna,2025-10-27,1,0,0,0,1,0,0,0,0
+424,21,m,ninguna (control preventivo),geriatría,2026-05-02,1,0,0,0,0,0,0,0,0
+425,21,m,ninguna (control preventivo),cardiología,2026-07-15,1,0,0,0,0,0,0,0,0
+426,21,m,ninguna (control preventivo),medicina interna,2026-02-17,1,0,0,0,0,0,0,0,0
+427,78,m,artrosis crónica de rodilla e hipertensión,endocrinología,2026-08-01,3,0,0,1,0,0,1,0,1
+428,78,m,artrosis crónica de rodilla e hipertensión,geriatría,2026-07-04,3,0,0,1,0,0,1,0,1
+429,78,m,artrosis crónica de rodilla e hipertensión,medicina interna,2026-03-16,3,0,0,1,0,0,1,0,1
+430,78,m,artrosis crónica de rodilla e hipertensión,medicina interna,2026-06-22,5,0,0,1,0,0,1,1,1
+431,37,m,trastorno depresivo mayor e insomnio,psiquiatría,2025-11-09,3,0,1,0,1,0,1,0,0
+432,37,m,trastorno depresivo mayor e insomnio,psiquiatría,2026-01-08,3,0,1,0,1,1,1,0,0
+433,37,m,trastorno depresivo mayor e insomnio,psiquiatría,2025-11-08,3,0,1,0,1,0,1,0,0
+434,37,m,trastorno depresivo mayor e insomnio,psiquiatría,2026-03-28,3,0,0,0,1,0,1,0,0
+435,56,m,trastorno depresivo mayor e insomnio,psiquiatría,2025-10-18,4,0,1,0,1,1,1,0,0
+436,56,m,trastorno depresivo mayor e insomnio,psiquiatría,2026-05-23,3,0,1,0,1,0,1,0,0
+437,60,m,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-08-09,3,0,1,0,1,0,1,0,0
+438,60,m,trastorno depresivo mayor e insomnio,psiquiatría,2025-12-01,2,0,0,0,1,0,0,0,0
+439,60,m,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-06-27,2,0,0,0,1,0,0,0,0
+440,60,m,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-09-18,2,0,0,0,1,0,0,0,0
+441,81,f,"cardiopatía isquémica, hta e hipercolesterolemia",medicina interna,2026-04-22,6,1,1,1,0,0,1,1,1
+442,81,f,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2025-12-19,5,1,1,1,0,1,1,1,1
+443,81,f,"cardiopatía isquémica, hta e hipercolesterolemia",cardiología,2026-08-31,4,1,0,1,0,0,1,0,1
+444,77,f,fibrilación auricular y fallo cardíaco leve,geriatría,2026-05-10,4,1,1,1,0,1,1,0,1
+445,77,f,fibrilación auricular y fallo cardíaco leve,geriatría,2026-09-18,5,1,1,1,0,1,1,1,1
+446,77,f,fibrilación auricular y fallo cardíaco leve,cardiología,2026-08-21,4,1,1,1,0,1,1,0,1
+447,73,m,"cardiopatía isquémica, hta e hipercolesterolemia",geriatría,2026-04-23,4,1,0,1,0,0,1,0,1
+448,73,m,"cardiopatía isquémica, hta e hipercolesterolemia",cardiología,2026-05-24,6,1,0,1,0,1,1,1,1
+449,70,f,"diabetes tipo 2, hta y dislipidemia",medicina interna,2026-02-17,4,0,0,1,0,0,1,0,1
+450,70,f,"diabetes tipo 2, hta y dislipidemia",medicina interna,2026-02-06,6,0,1,1,0,0,1,1,1
+451,70,f,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2025-10-17,6,0,0,1,0,1,1,1,1
+452,30,f,ninguna (control preventivo),neurología,2026-02-03,1,0,1,0,0,0,0,0,0
+453,30,f,ninguna (control preventivo),neurología,2026-04-08,1,0,1,0,0,0,0,0,0
+454,30,f,ninguna (control preventivo),psiquiatría,2026-08-03,1,0,1,0,0,0,0,0,0
+455,30,f,ninguna (control preventivo),medicina interna,2026-02-25,1,0,1,0,0,0,0,0,0
+456,62,f,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2025-10-26,4,0,0,1,0,0,1,0,0
+457,62,f,"diabetes tipo 2, hta y dislipidemia",endocrinología,2025-12-23,4,0,0,1,0,0,1,0,0
+458,62,f,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-04-18,5,0,0,1,0,0,1,1,0
+459,62,f,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-03-01,4,0,0,1,0,0,1,0,0
+460,76,f,epoc y asma bronquial,atención primaria / familia,2025-10-27,4,0,0,0,0,0,1,0,1
+461,76,f,epoc y asma bronquial,neumología,2025-11-29,4,0,1,0,0,0,1,0,1
+462,76,f,epoc y asma bronquial,urgencias hospitalarias,2026-02-10,4,0,0,1,0,0,1,0,1
+463,76,f,epoc y asma bronquial,neumología,2026-04-27,5,0,1,0,0,0,1,1,1
+464,48,m,trastorno depresivo mayor e insomnio,atención primaria / familia,2025-11-13,4,0,0,1,1,1,1,0,0
+465,48,m,trastorno depresivo mayor e insomnio,atención primaria / familia,2025-12-19,3,0,0,0,1,0,1,0,0
+466,48,m,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-08-09,3,0,0,1,1,0,1,0,0
+467,48,m,trastorno depresivo mayor e insomnio,psiquiatría,2026-03-11,3,0,1,0,1,1,1,0,0
+468,85,m,"cardiopatía isquémica, hta e hipercolesterolemia",geriatría,2025-11-26,4,1,0,1,0,0,1,0,1
+469,85,m,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2025-11-07,4,1,0,1,0,0,1,0,1
+470,85,m,"cardiopatía isquémica, hta e hipercolesterolemia",medicina interna,2026-09-11,5,1,0,1,1,0,1,1,1
+471,85,m,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2025-12-05,4,1,0,1,0,0,1,0,1
+472,84,f,insuficiencia cardíaca congestiva (nyha iii),cardiología,2026-08-11,5,0,0,1,0,1,1,1,1
+473,84,f,insuficiencia cardíaca congestiva (nyha iii),medicina general,2026-04-10,5,0,0,1,1,1,1,1,1
+474,84,f,insuficiencia cardíaca congestiva (nyha iii),medicina interna,2026-03-31,5,0,1,1,0,1,1,1,1
+475,36,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-03-13,4,0,0,1,1,1,1,0,0
+476,36,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-06-20,3,0,0,0,1,0,1,0,0
+477,36,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-08-14,3,0,1,0,1,0,1,0,0
+478,36,f,trastorno depresivo mayor e insomnio,psiquiatría,2025-12-11,2,0,0,0,1,0,0,0,0
+479,75,f,"cardiopatía isquémica, hta e hipercolesterolemia",medicina interna,2025-12-11,5,1,1,1,0,0,1,1,1
+480,75,f,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2025-12-29,4,1,0,1,0,0,1,0,1
+481,75,f,"cardiopatía isquémica, hta e hipercolesterolemia",medicina interna,2026-01-21,5,1,1,1,0,0,1,1,1
+482,75,f,"cardiopatía isquémica, hta e hipercolesterolemia",cardiología,2026-08-04,5,1,0,1,0,0,1,1,1
+483,52,m,epoc y asma bronquial,urgencias hospitalarias,2026-01-23,4,0,0,0,0,0,1,0,0
+484,52,m,epoc y asma bronquial,urgencias hospitalarias,2026-06-03,4,0,0,0,0,0,1,0,0
+485,52,m,epoc y asma bronquial,neumología,2026-02-19,4,0,0,0,0,0,1,0,0
+486,74,m,fibrilación auricular y fallo cardíaco leve,geriatría,2026-01-19,3,1,0,1,0,1,1,0,1
+487,74,m,fibrilación auricular y fallo cardíaco leve,medicina interna,2026-05-01,4,1,0,1,0,1,1,0,1
+488,74,m,fibrilación auricular y fallo cardíaco leve,geriatría,2025-10-22,4,1,1,1,0,1,1,0,1
+489,74,m,fibrilación auricular y fallo cardíaco leve,geriatría,2026-01-24,3,1,0,1,0,1,1,0,1
+490,54,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-02-05,3,0,0,0,1,0,1,0,0
+491,54,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-03-06,3,0,1,0,1,1,1,0,0
+492,54,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-09-11,3,0,0,0,1,0,1,0,0
+493,54,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-05-15,3,0,1,0,1,1,1,0,0
+494,64,f,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-06-26,5,0,0,1,0,0,1,1,0
+495,64,f,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2025-11-27,4,0,0,1,0,0,1,0,0
+496,64,f,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2025-11-11,5,0,0,1,0,0,1,1,0
+497,54,m,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-05-14,5,0,0,1,0,0,1,1,0
+498,54,m,"diabetes tipo 2, hta y dislipidemia",medicina interna,2025-10-23,5,0,0,1,0,1,1,1,0
+499,54,m,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-06-27,4,0,0,1,0,0,1,0,0
+500,54,m,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-02-24,4,0,0,1,0,0,1,0,0
+501,28,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-04-03,2,0,0,0,1,0,0,0,0
+502,28,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-05-11,4,0,1,0,1,0,1,0,0
+503,28,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-01-18,3,0,0,0,1,0,1,0,0
+504,28,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-05-26,3,0,0,0,1,0,1,0,0
+505,23,f,ninguna (control preventivo),medicina interna,2026-02-12,1,0,1,0,0,0,0,0,0
+506,23,f,ninguna (control preventivo),neurología,2026-04-26,1,0,1,0,0,0,0,0,0
+507,23,f,ninguna (control preventivo),urgencias hospitalarias,2025-11-04,1,0,0,0,0,0,0,0,0
+508,86,f,insuficiencia cardíaca congestiva (nyha iii),neumología,2026-04-29,5,0,1,1,0,1,1,1,1
+509,86,f,insuficiencia cardíaca congestiva (nyha iii),geriatría,2026-01-23,5,0,0,1,0,1,1,1,1
+510,83,f,artrosis crónica de rodilla e hipertensión,atención primaria / familia,2026-06-17,4,0,0,1,0,0,1,0,1
+511,83,f,artrosis crónica de rodilla e hipertensión,neurología,2026-06-19,4,0,0,1,0,0,1,0,1
+512,83,f,artrosis crónica de rodilla e hipertensión,medicina interna,2025-11-10,4,0,0,1,0,0,1,0,1
+513,84,f,insuficiencia cardíaca congestiva (nyha iii),neurología,2025-11-28,5,0,1,1,0,1,1,1,1
+514,84,f,insuficiencia cardíaca congestiva (nyha iii),reumatología,2026-04-27,4,0,0,1,0,1,1,0,1
+515,84,f,insuficiencia cardíaca congestiva (nyha iii),urgencias hospitalarias,2026-03-25,6,0,0,1,1,1,1,1,1
+516,84,f,insuficiencia cardíaca congestiva (nyha iii),neumología,2026-03-31,4,0,0,1,0,1,1,0,1
+517,72,f,"cardiopatía isquémica, hta e hipercolesterolemia",medicina interna,2026-05-10,5,1,1,1,0,1,1,1,1
+518,72,f,"cardiopatía isquémica, hta e hipercolesterolemia",cardiología,2026-07-15,5,1,0,1,1,0,1,1,1
+519,86,f,fibrilación auricular y fallo cardíaco leve,urgencias hospitalarias,2025-10-23,4,1,0,1,0,1,1,0,1
+520,86,f,fibrilación auricular y fallo cardíaco leve,cardiología,2025-11-11,4,1,0,1,0,1,1,0,1
+521,54,f,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-04-22,6,0,1,1,0,1,1,1,0
+522,54,f,"diabetes tipo 2, hta y dislipidemia",endocrinología,2025-12-27,5,0,0,1,1,0,1,1,0
+523,54,f,"diabetes tipo 2, hta y dislipidemia",medicina interna,2026-03-14,5,0,0,1,0,0,1,1,0
+524,54,f,"diabetes tipo 2, hta y dislipidemia",medicina interna,2026-09-30,6,0,0,1,1,0,1,1,0
+525,70,f,epoc y asma bronquial,neumología,2025-12-13,4,0,0,0,1,0,1,0,1
+526,70,f,epoc y asma bronquial,urgencias hospitalarias,2026-08-15,3,0,0,0,0,0,1,0,1
+527,60,m,epoc y asma bronquial,urgencias hospitalarias,2026-05-17,4,0,0,0,0,0,1,0,0
+528,60,m,epoc y asma bronquial,neumología,2026-02-08,4,0,1,0,0,0,1,0,0
+529,77,f,fibrilación auricular y fallo cardíaco leve,medicina interna,2026-05-10,4,1,0,1,0,1,1,0,1
+530,77,f,fibrilación auricular y fallo cardíaco leve,geriatría,2025-11-11,4,1,0,1,1,1,1,0,1
+531,77,f,fibrilación auricular y fallo cardíaco leve,cardiología,2026-07-28,4,1,0,1,0,1,1,0,1
+532,77,f,fibrilación auricular y fallo cardíaco leve,cardiología,2026-01-06,4,1,0,1,0,1,1,0,1
+533,73,f,fibrilación auricular y fallo cardíaco leve,medicina interna,2026-04-15,4,1,1,1,0,1,1,0,1
+534,73,f,fibrilación auricular y fallo cardíaco leve,medicina interna,2026-07-28,4,1,0,1,0,1,1,0,1
+535,73,f,fibrilación auricular y fallo cardíaco leve,cardiología,2026-07-01,4,1,0,1,0,1,1,0,1
+536,73,f,fibrilación auricular y fallo cardíaco leve,urgencias hospitalarias,2026-09-11,5,1,1,1,0,1,1,1,1
+537,78,f,"cardiopatía isquémica, hta e hipercolesterolemia",medicina interna,2026-08-19,4,1,0,1,0,0,1,0,1
+538,78,f,"cardiopatía isquémica, hta e hipercolesterolemia",geriatría,2026-04-22,6,1,1,1,0,1,1,1,1
+539,78,f,"cardiopatía isquémica, hta e hipercolesterolemia",cardiología,2025-11-25,5,1,0,1,0,1,1,1,1
+540,54,m,epoc y asma bronquial,atención primaria / familia,2025-11-27,4,0,0,0,0,0,1,0,0
+541,54,m,epoc y asma bronquial,urgencias hospitalarias,2025-12-22,3,0,0,0,0,0,1,0,0
+542,54,m,epoc y asma bronquial,neumología,2026-07-14,4,0,0,0,0,0,1,0,0
+543,57,m,"diabetes tipo 2, hta y dislipidemia",medicina interna,2025-11-14,6,0,0,1,0,1,1,1,0
+544,57,m,"diabetes tipo 2, hta y dislipidemia",medicina interna,2026-02-05,5,0,0,1,0,0,1,1,0
+545,57,m,"diabetes tipo 2, hta y dislipidemia",endocrinología,2025-12-30,6,0,0,1,0,1,1,1,0
+546,57,m,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-07-29,5,0,0,1,0,0,1,1,0
+547,80,m,artrosis crónica de rodilla e hipertensión,medicina interna,2026-08-31,3,0,0,1,0,0,1,0,1
+548,80,m,artrosis crónica de rodilla e hipertensión,neurología,2025-12-15,5,0,1,1,0,1,1,1,1
+549,27,m,ninguna (control preventivo),neumología,2026-05-28,1,0,0,0,0,0,0,0,0
+550,27,m,ninguna (control preventivo),endocrinología,2026-07-24,1,0,0,0,0,0,0,0,0
+551,27,m,ninguna (control preventivo),geriatría,2026-05-13,1,0,0,0,0,0,0,0,0
+552,27,m,ninguna (control preventivo),neumología,2026-04-05,1,0,0,0,1,0,0,0,0
+553,54,m,"diabetes tipo 2, hta y dislipidemia",endocrinología,2025-10-23,5,0,1,1,0,0,1,1,0
+554,54,m,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-07-09,4,0,0,1,0,0,1,0,0
+555,54,m,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-07-26,4,0,0,1,0,0,1,0,0
+556,54,m,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-09-18,5,0,0,1,0,1,1,1,0
+557,72,f,epoc y asma bronquial,neumología,2026-06-11,3,0,0,0,0,0,1,0,1
+558,72,f,epoc y asma bronquial,urgencias hospitalarias,2026-04-07,4,0,0,0,0,0,1,0,1
+559,72,f,epoc y asma bronquial,atención primaria / familia,2026-09-18,4,0,0,0,0,0,1,0,1
+560,77,f,epoc y asma bronquial,atención primaria / familia,2026-05-21,3,0,0,0,0,0,1,0,1
+561,77,f,epoc y asma bronquial,atención primaria / familia,2026-03-30,4,0,0,0,0,0,1,0,1
+562,77,f,epoc y asma bronquial,atención primaria / familia,2026-08-30,4,0,0,0,1,0,1,0,1
+563,77,f,epoc y asma bronquial,urgencias hospitalarias,2026-04-11,4,0,0,0,0,0,1,0,1
+564,87,f,insuficiencia cardíaca congestiva (nyha iii),geriatría,2026-01-25,6,0,0,1,1,1,1,1,1
+565,87,f,insuficiencia cardíaca congestiva (nyha iii),geriatría,2026-06-22,5,0,0,1,0,1,1,1,1
+566,58,f,epoc y asma bronquial,neumología,2025-11-04,4,0,0,0,0,0,1,0,0
+567,58,f,epoc y asma bronquial,atención primaria / familia,2026-02-04,4,0,0,0,1,0,1,0,0
+568,28,m,ninguna (control preventivo),medicina interna,2026-03-12,1,0,1,0,0,0,0,0,0
+569,28,m,ninguna (control preventivo),geriatría,2026-07-18,1,0,1,0,0,0,0,0,0
+570,28,m,ninguna (control preventivo),medicina interna,2026-07-25,1,0,1,0,0,0,0,0,0
+571,28,m,ninguna (control preventivo),neurología,2026-03-15,2,0,1,0,0,0,0,0,0
+572,84,m,artrosis crónica de rodilla e hipertensión,psiquiatría,2026-06-20,4,0,0,1,0,0,1,0,1
+573,84,m,artrosis crónica de rodilla e hipertensión,atención primaria / familia,2026-07-13,3,0,0,1,0,0,1,0,1
+574,77,f,"cardiopatía isquémica, hta e hipercolesterolemia",geriatría,2026-07-07,6,1,1,1,0,1,1,1,1
+575,77,f,"cardiopatía isquémica, hta e hipercolesterolemia",cardiología,2025-12-07,6,1,1,1,0,0,1,1,1
+576,77,f,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2026-06-27,4,1,0,1,0,0,1,0,1
+577,77,f,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2026-07-10,4,1,0,1,0,0,1,0,1
+578,54,f,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-01-24,6,0,1,1,1,0,1,1,0
+579,54,f,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-01-05,4,0,0,1,0,0,1,0,0
+580,54,f,"diabetes tipo 2, hta y dislipidemia",medicina interna,2025-11-10,5,0,0,1,0,0,1,1,0
+581,54,f,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2025-10-16,5,0,0,1,0,0,1,1,0
+582,69,f,artrosis crónica de rodilla e hipertensión,neurología,2026-04-12,3,0,0,1,0,0,1,0,1
+583,69,f,artrosis crónica de rodilla e hipertensión,neurología,2025-10-17,5,0,1,1,0,0,1,1,1
+584,69,f,artrosis crónica de rodilla e hipertensión,urgencias hospitalarias,2026-08-27,4,0,0,1,0,0,1,0,1
+585,60,f,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-10-06,5,0,0,1,1,0,1,1,0
+586,60,f,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-08-09,6,0,1,1,0,1,1,1,0
+587,84,f,fibrilación auricular y fallo cardíaco leve,cardiología,2026-04-06,4,1,1,1,0,1,1,0,1
+588,84,f,fibrilación auricular y fallo cardíaco leve,urgencias hospitalarias,2026-05-28,5,1,0,1,0,1,1,1,1
+589,84,f,fibrilación auricular y fallo cardíaco leve,urgencias hospitalarias,2026-06-26,4,1,0,1,0,1,1,0,1
+590,71,m,insuficiencia cardíaca congestiva (nyha iii),neumología,2025-12-26,5,0,0,1,0,1,1,1,1
+591,71,m,insuficiencia cardíaca congestiva (nyha iii),medicina interna,2026-03-19,5,0,0,1,0,1,1,1,1
+592,71,m,insuficiencia cardíaca congestiva (nyha iii),psiquiatría,2026-06-13,4,0,0,1,0,1,1,0,1
+593,84,f,fibrilación auricular y fallo cardíaco leve,urgencias hospitalarias,2026-06-21,3,1,0,1,0,1,1,0,1
+594,84,f,fibrilación auricular y fallo cardíaco leve,cardiología,2025-11-28,5,1,1,1,0,1,1,1,1
+595,76,f,epoc y asma bronquial,atención primaria / familia,2026-02-09,4,0,1,0,0,0,1,0,1
+596,76,f,epoc y asma bronquial,neumología,2026-04-02,4,0,0,0,0,0,1,0,1
+597,85,f,"cardiopatía isquémica, hta e hipercolesterolemia",geriatría,2025-11-28,4,1,0,1,0,0,1,0,1
+598,85,f,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2026-07-11,5,1,0,1,1,0,1,1,1
+599,85,f,"cardiopatía isquémica, hta e hipercolesterolemia",geriatría,2026-01-16,5,1,0,1,0,0,1,1,1
+600,84,f,fibrilación auricular y fallo cardíaco leve,medicina interna,2025-10-16,5,1,1,1,0,1,1,1,1
+601,84,f,fibrilación auricular y fallo cardíaco leve,cardiología,2025-11-07,4,1,0,1,0,1,1,0,1
+602,84,f,fibrilación auricular y fallo cardíaco leve,geriatría,2026-03-18,4,1,0,1,0,1,1,0,1
+603,84,f,fibrilación auricular y fallo cardíaco leve,cardiología,2026-01-16,4,1,1,1,0,1,1,0,1
+604,53,f,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-05-16,4,0,0,1,0,0,1,0,0
+605,53,f,"diabetes tipo 2, hta y dislipidemia",medicina interna,2026-04-13,4,0,0,1,0,0,1,0,0
+606,53,f,"diabetes tipo 2, hta y dislipidemia",endocrinología,2025-12-02,5,0,0,1,0,0,1,1,0
+607,53,f,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-05-28,5,0,1,1,0,0,1,1,0
+608,77,m,fibrilación auricular y fallo cardíaco leve,geriatría,2026-05-11,3,1,0,1,0,1,1,0,1
+609,77,m,fibrilación auricular y fallo cardíaco leve,geriatría,2026-05-30,4,1,0,1,0,1,1,0,1
+610,77,m,fibrilación auricular y fallo cardíaco leve,geriatría,2026-06-06,3,1,0,1,0,1,1,0,1
+611,77,m,fibrilación auricular y fallo cardíaco leve,cardiología,2026-02-15,5,1,1,1,0,1,1,1,1
+612,68,m,epoc y asma bronquial,neumología,2025-10-14,3,0,0,0,0,0,1,0,1
+613,68,m,epoc y asma bronquial,atención primaria / familia,2026-04-11,4,0,0,0,0,0,1,0,1
+614,68,m,epoc y asma bronquial,urgencias hospitalarias,2026-06-03,4,0,1,0,0,0,1,0,1
+615,68,m,epoc y asma bronquial,neumología,2026-04-16,4,0,1,0,0,0,1,0,1
+616,38,m,ninguna (control preventivo),neurología,2026-06-19,1,0,0,0,0,0,0,0,0
+617,38,m,ninguna (control preventivo),psiquiatría,2026-07-03,1,0,0,0,1,0,0,0,0
+618,38,m,ninguna (control preventivo),atención primaria / familia,2026-05-26,1,0,0,0,0,0,0,0,0
+619,79,f,artrosis crónica de rodilla e hipertensión,geriatría,2026-04-09,4,0,1,1,0,1,1,0,1
+620,79,f,artrosis crónica de rodilla e hipertensión,medicina general,2025-10-27,4,0,1,1,0,1,1,0,1
+621,79,f,artrosis crónica de rodilla e hipertensión,medicina interna,2026-01-04,3,0,0,1,0,0,1,0,1
+622,79,f,artrosis crónica de rodilla e hipertensión,psiquiatría,2026-04-30,3,0,0,1,0,0,1,0,1
+623,86,f,insuficiencia cardíaca congestiva (nyha iii),psiquiatría,2026-05-21,5,0,0,1,0,1,1,1,1
+624,86,f,insuficiencia cardíaca congestiva (nyha iii),reumatología,2026-05-18,6,0,0,1,1,1,1,1,1
+625,86,f,insuficiencia cardíaca congestiva (nyha iii),psiquiatría,2026-03-06,5,0,0,1,0,1,1,1,1
+626,86,f,insuficiencia cardíaca congestiva (nyha iii),medicina general,2026-03-21,4,0,0,1,0,1,1,0,1
+627,68,f,artrosis crónica de rodilla e hipertensión,neumología,2025-10-16,4,0,1,1,0,0,1,0,1
+628,68,f,artrosis crónica de rodilla e hipertensión,neurología,2026-03-28,4,0,0,1,0,0,1,0,1
+629,69,f,"cardiopatía isquémica, hta e hipercolesterolemia",geriatría,2026-07-05,5,1,0,1,0,1,1,1,1
+630,69,f,"cardiopatía isquémica, hta e hipercolesterolemia",geriatría,2026-04-16,6,1,0,1,0,1,1,1,1
+631,69,f,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2026-04-05,5,1,1,1,0,0,1,1,1
+632,67,f,artrosis crónica de rodilla e hipertensión,atención primaria / familia,2025-10-22,3,0,0,1,0,0,1,0,1
+633,67,f,artrosis crónica de rodilla e hipertensión,neumología,2026-06-10,5,0,1,1,0,0,1,1,1
+634,67,f,artrosis crónica de rodilla e hipertensión,medicina interna,2026-02-08,5,0,0,1,1,0,1,1,1
+635,67,f,artrosis crónica de rodilla e hipertensión,medicina interna,2026-01-08,4,0,0,1,0,0,1,0,1
+636,73,m,insuficiencia cardíaca congestiva (nyha iii),medicina interna,2025-12-22,6,0,1,1,0,1,1,1,1
+637,73,m,insuficiencia cardíaca congestiva (nyha iii),psiquiatría,2026-05-31,5,0,0,1,0,1,1,1,1
+638,73,m,insuficiencia cardíaca congestiva (nyha iii),endocrinología,2026-05-28,5,0,0,1,0,1,1,1,1
+639,73,m,insuficiencia cardíaca congestiva (nyha iii),endocrinología,2026-05-30,6,0,1,1,1,1,1,1,1
+640,39,m,trastorno depresivo mayor e insomnio,psiquiatría,2025-12-17,2,0,0,0,1,0,0,0,0
+641,39,m,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-04-25,2,0,0,0,1,0,0,0,0
+642,79,m,"cardiopatía isquémica, hta e hipercolesterolemia",geriatría,2026-03-27,5,1,1,1,0,0,1,1,1
+643,79,m,"cardiopatía isquémica, hta e hipercolesterolemia",geriatría,2025-11-15,5,1,0,1,0,0,1,1,1
+644,60,m,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-08-29,5,0,0,1,0,0,1,1,0
+645,60,m,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-05-12,5,0,1,1,0,0,1,1,0
+646,72,m,fibrilación auricular y fallo cardíaco leve,urgencias hospitalarias,2026-04-06,4,1,1,1,0,1,1,0,1
+647,72,m,fibrilación auricular y fallo cardíaco leve,medicina interna,2026-08-05,4,1,0,1,0,1,1,0,1
+648,72,m,fibrilación auricular y fallo cardíaco leve,medicina interna,2026-08-29,5,1,1,1,0,1,1,1,1
+649,84,f,fibrilación auricular y fallo cardíaco leve,cardiología,2026-09-11,3,1,0,1,0,1,1,0,1
+650,84,f,fibrilación auricular y fallo cardíaco leve,cardiología,2026-08-27,5,1,1,1,0,1,1,1,1
+651,84,f,fibrilación auricular y fallo cardíaco leve,medicina interna,2026-05-03,5,1,1,1,0,1,1,1,1
+652,84,f,fibrilación auricular y fallo cardíaco leve,medicina interna,2026-08-02,5,1,1,1,0,1,1,1,1
+653,57,m,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-02-11,3,0,1,0,1,0,1,0,0
+654,57,m,trastorno depresivo mayor e insomnio,psiquiatría,2025-10-16,3,0,0,0,1,0,1,0,0
+655,57,m,trastorno depresivo mayor e insomnio,atención primaria / familia,2025-11-17,3,0,1,0,1,0,1,0,0
+656,71,m,epoc y asma bronquial,atención primaria / familia,2026-02-04,4,0,1,0,0,0,1,0,1
+657,71,m,epoc y asma bronquial,urgencias hospitalarias,2026-04-04,5,0,0,0,1,0,1,1,1
+658,71,m,epoc y asma bronquial,urgencias hospitalarias,2026-07-31,4,0,0,1,0,0,1,0,1
+659,80,m,fibrilación auricular y fallo cardíaco leve,cardiología,2026-05-08,3,1,0,1,0,1,1,0,1
+660,80,m,fibrilación auricular y fallo cardíaco leve,medicina interna,2025-12-07,3,1,0,1,0,1,1,0,1
+661,80,m,fibrilación auricular y fallo cardíaco leve,urgencias hospitalarias,2026-07-04,4,1,1,1,0,1,1,0,1
+662,81,m,insuficiencia cardíaca congestiva (nyha iii),reumatología,2025-11-12,5,0,1,1,0,1,1,1,1
+663,81,m,insuficiencia cardíaca congestiva (nyha iii),medicina general,2026-03-06,5,0,0,1,0,1,1,1,1
+664,53,f,epoc y asma bronquial,atención primaria / familia,2025-10-18,4,0,1,0,0,0,1,0,0
+665,53,f,epoc y asma bronquial,urgencias hospitalarias,2026-05-24,4,0,1,0,0,0,1,0,0
+666,53,f,epoc y asma bronquial,neumología,2026-05-13,4,0,0,0,0,0,1,0,0
+667,53,f,epoc y asma bronquial,atención primaria / familia,2025-10-15,5,0,1,0,0,0,1,1,0
+668,64,m,epoc y asma bronquial,neumología,2026-09-27,3,0,0,0,0,0,1,0,0
+669,64,m,epoc y asma bronquial,atención primaria / familia,2026-08-05,4,0,1,0,0,0,1,0,0
+670,64,m,epoc y asma bronquial,neumología,2026-07-23,4,0,0,0,0,0,1,0,0
+671,64,m,epoc y asma bronquial,urgencias hospitalarias,2026-01-26,5,0,1,0,0,0,1,1,0
+672,63,m,epoc y asma bronquial,urgencias hospitalarias,2026-09-10,4,0,0,1,0,0,1,0,0
+673,63,m,epoc y asma bronquial,neumología,2026-07-08,3,0,0,0,0,0,1,0,0
+674,51,m,trastorno depresivo mayor e insomnio,psiquiatría,2026-10-02,2,0,0,0,1,0,0,0,0
+675,51,m,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-03-25,3,0,1,0,1,1,1,0,0
+676,51,m,trastorno depresivo mayor e insomnio,psiquiatría,2026-01-15,3,0,1,0,1,0,1,0,0
+677,72,m,fibrilación auricular y fallo cardíaco leve,cardiología,2026-07-19,3,1,0,1,0,1,1,0,1
+678,72,m,fibrilación auricular y fallo cardíaco leve,geriatría,2026-08-07,5,1,1,1,0,1,1,1,1
+679,72,m,fibrilación auricular y fallo cardíaco leve,medicina interna,2025-11-01,4,1,0,1,0,1,1,0,1
+680,69,m,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-10-01,4,0,0,1,0,0,1,0,1
+681,69,m,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-03-20,5,0,1,1,0,1,1,1,1
+682,69,m,"diabetes tipo 2, hta y dislipidemia",medicina interna,2025-10-20,5,0,1,1,0,0,1,1,1
+683,72,m,insuficiencia cardíaca congestiva (nyha iii),geriatría,2026-06-03,5,0,1,1,0,1,1,1,1
+684,72,m,insuficiencia cardíaca congestiva (nyha iii),medicina interna,2025-11-22,6,0,1,1,1,1,1,1,1
+685,47,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-08-05,3,0,0,0,1,0,1,0,0
+686,47,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-04-14,3,0,0,1,1,0,1,0,0
+687,69,f,artrosis crónica de rodilla e hipertensión,urgencias hospitalarias,2026-08-01,3,0,0,1,0,0,1,0,1
+688,69,f,artrosis crónica de rodilla e hipertensión,neumología,2026-02-26,3,0,0,1,0,0,1,0,1
+689,69,f,artrosis crónica de rodilla e hipertensión,geriatría,2025-12-22,4,0,0,1,0,0,1,0,1
+690,72,f,insuficiencia cardíaca congestiva (nyha iii),neumología,2025-12-06,6,0,0,1,0,1,1,1,1
+691,72,f,insuficiencia cardíaca congestiva (nyha iii),neumología,2026-05-27,5,0,1,1,0,1,1,1,1
+692,72,f,insuficiencia cardíaca congestiva (nyha iii),reumatología,2026-01-22,4,0,0,1,0,1,1,0,1
+693,76,f,"cardiopatía isquémica, hta e hipercolesterolemia",medicina interna,2026-04-05,5,1,1,1,0,1,1,1,1
+694,76,f,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2026-01-06,5,1,1,1,0,0,1,1,1
+695,76,f,"cardiopatía isquémica, hta e hipercolesterolemia",medicina interna,2025-12-30,5,1,0,1,0,0,1,1,1
+696,76,f,"cardiopatía isquémica, hta e hipercolesterolemia",cardiología,2026-04-27,6,1,1,1,0,1,1,1,1
+697,80,m,insuficiencia cardíaca congestiva (nyha iii),atención primaria / familia,2026-09-22,5,0,0,1,1,1,1,1,1
+698,80,m,insuficiencia cardíaca congestiva (nyha iii),reumatología,2025-11-14,5,0,0,1,0,1,1,1,1
+699,52,m,epoc y asma bronquial,neumología,2026-05-30,4,0,0,0,0,0,1,0,0
+700,52,m,epoc y asma bronquial,neumología,2026-10-02,5,0,1,0,0,0,1,1,0
+701,52,m,epoc y asma bronquial,atención primaria / familia,2026-04-07,3,0,0,0,0,0,1,0,0
+702,52,m,epoc y asma bronquial,atención primaria / familia,2026-04-03,4,0,0,0,0,0,1,0,0
+703,77,m,artrosis crónica de rodilla e hipertensión,urgencias hospitalarias,2026-09-02,4,0,0,1,1,0,1,0,1
+704,77,m,artrosis crónica de rodilla e hipertensión,cardiología,2026-08-20,3,0,0,1,0,0,1,0,1
+705,78,f,insuficiencia cardíaca congestiva (nyha iii),neumología,2026-07-02,5,0,0,1,0,1,1,1,1
+706,78,f,insuficiencia cardíaca congestiva (nyha iii),neumología,2026-07-09,4,0,0,1,0,1,1,0,1
+707,71,f,fibrilación auricular y fallo cardíaco leve,geriatría,2025-11-16,4,1,0,1,0,1,1,0,1
+708,71,f,fibrilación auricular y fallo cardíaco leve,medicina interna,2026-08-16,3,1,0,1,0,1,1,0,1
+709,78,m,fibrilación auricular y fallo cardíaco leve,medicina interna,2026-04-19,5,1,0,1,0,1,1,1,1
+710,78,m,fibrilación auricular y fallo cardíaco leve,geriatría,2026-04-30,4,1,0,1,0,1,1,0,1
+711,78,m,fibrilación auricular y fallo cardíaco leve,medicina interna,2026-04-26,4,1,0,1,1,1,1,0,1
+712,78,m,fibrilación auricular y fallo cardíaco leve,geriatría,2026-05-31,4,1,0,1,0,1,1,0,1
+713,32,f,ninguna (control preventivo),urgencias hospitalarias,2026-09-21,1,0,0,0,0,0,0,0,0
+714,32,f,ninguna (control preventivo),medicina interna,2026-05-07,1,0,0,0,1,0,0,0,0
+715,82,f,insuficiencia cardíaca congestiva (nyha iii),medicina interna,2026-09-27,4,0,0,1,0,1,1,0,1
+716,82,f,insuficiencia cardíaca congestiva (nyha iii),neumología,2026-01-20,6,0,1,1,0,1,1,1,1
+717,82,f,insuficiencia cardíaca congestiva (nyha iii),endocrinología,2026-02-15,6,0,0,1,1,1,1,1,1
+718,30,m,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-06-11,3,0,0,1,1,0,1,0,0
+719,30,m,trastorno depresivo mayor e insomnio,psiquiatría,2025-12-21,2,0,0,0,1,0,0,0,0
+720,74,m,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2026-07-12,4,1,0,1,0,0,1,0,1
+721,74,m,"cardiopatía isquémica, hta e hipercolesterolemia",cardiología,2025-12-17,6,1,0,1,1,0,1,1,1
+722,74,m,"cardiopatía isquémica, hta e hipercolesterolemia",cardiología,2026-03-27,4,1,0,1,0,0,1,0,1
+723,48,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-04-13,4,0,1,0,1,0,1,0,0
+724,48,f,trastorno depresivo mayor e insomnio,psiquiatría,2025-11-08,3,0,1,0,1,0,1,0,0
+725,48,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-05-05,4,0,0,0,1,1,1,0,0
+726,56,m,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-06-17,5,0,0,1,0,0,1,1,0
+727,56,m,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-02-22,6,0,1,1,0,1,1,1,0
+728,56,m,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-03-21,5,0,1,1,0,0,1,1,0
+729,56,m,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-09-13,5,0,1,1,0,0,1,1,0
+730,71,f,insuficiencia cardíaca congestiva (nyha iii),geriatría,2025-10-16,4,0,0,1,0,1,1,0,1
+731,71,f,insuficiencia cardíaca congestiva (nyha iii),psiquiatría,2026-06-29,6,0,0,1,1,1,1,1,1
+732,71,f,insuficiencia cardíaca congestiva (nyha iii),atención primaria / familia,2026-01-13,5,0,0,1,0,1,1,1,1
+733,82,f,"cardiopatía isquémica, hta e hipercolesterolemia",cardiología,2025-10-23,5,1,0,1,0,0,1,1,1
+734,82,f,"cardiopatía isquémica, hta e hipercolesterolemia",medicina interna,2026-04-13,5,1,0,1,0,0,1,1,1
+735,82,f,"cardiopatía isquémica, hta e hipercolesterolemia",medicina interna,2026-05-05,4,1,0,1,0,0,1,0,1
+736,68,m,epoc y asma bronquial,neumología,2025-11-23,4,0,0,0,0,0,1,0,1
+737,68,m,epoc y asma bronquial,urgencias hospitalarias,2025-10-23,4,0,0,0,0,0,1,0,1
+738,68,m,epoc y asma bronquial,atención primaria / familia,2026-08-12,4,0,0,0,0,0,1,0,1
+739,82,f,fibrilación auricular y fallo cardíaco leve,geriatría,2026-10-01,5,1,1,1,0,1,1,1,1
+740,82,f,fibrilación auricular y fallo cardíaco leve,geriatría,2026-09-27,5,1,0,1,1,1,1,1,1
+741,82,f,fibrilación auricular y fallo cardíaco leve,geriatría,2026-01-14,4,1,0,1,0,1,1,0,1
+742,41,m,ninguna (control preventivo),medicina interna,2025-10-18,1,0,0,0,0,0,0,0,0
+743,41,m,ninguna (control preventivo),neumología,2025-11-03,1,0,1,0,0,0,0,0,0
+744,78,f,artrosis crónica de rodilla e hipertensión,neurología,2025-10-17,4,0,0,1,0,0,1,0,1
+745,78,f,artrosis crónica de rodilla e hipertensión,cardiología,2026-10-04,4,0,0,1,0,0,1,0,1
+746,49,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-04-07,3,0,0,0,1,0,1,0,0
+747,49,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-03-25,2,0,0,0,1,0,0,0,0
+748,49,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-08-19,3,0,0,0,1,0,1,0,0
+749,49,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-07-05,3,0,0,0,1,0,1,0,0
+750,86,m,fibrilación auricular y fallo cardíaco leve,cardiología,2026-09-27,5,1,0,1,0,1,1,1,1
+751,86,m,fibrilación auricular y fallo cardíaco leve,medicina interna,2026-03-21,5,1,1,1,0,1,1,1,1
+752,86,m,fibrilación auricular y fallo cardíaco leve,geriatría,2026-06-10,3,1,0,1,0,1,1,0,1
+753,86,m,fibrilación auricular y fallo cardíaco leve,cardiología,2026-03-24,3,1,0,1,0,1,1,0,1
+754,59,m,"diabetes tipo 2, hta y dislipidemia",medicina interna,2026-07-23,4,0,0,1,0,0,1,0,0
+755,59,m,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-08-25,5,0,1,1,0,0,1,1,0
+756,71,m,"diabetes tipo 2, hta y dislipidemia",endocrinología,2025-10-22,6,0,0,1,0,1,1,1,1
+757,71,m,"diabetes tipo 2, hta y dislipidemia",medicina interna,2025-12-03,6,0,1,1,0,0,1,1,1
+758,71,m,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2025-12-15,5,0,0,1,1,0,1,1,1
+759,71,m,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-05-03,4,0,0,1,0,0,1,0,1
+760,33,m,ninguna (control preventivo),geriatría,2026-03-02,1,0,0,0,0,0,0,0,0
+761,33,m,ninguna (control preventivo),cardiología,2026-04-29,1,0,0,0,0,0,0,0,0
+762,79,f,insuficiencia cardíaca congestiva (nyha iii),medicina interna,2026-07-26,5,0,0,1,0,1,1,1,1
+763,79,f,insuficiencia cardíaca congestiva (nyha iii),reumatología,2026-03-11,5,0,0,1,0,1,1,1,1
+764,79,f,insuficiencia cardíaca congestiva (nyha iii),medicina interna,2025-11-16,6,0,1,1,0,1,1,1,1
+765,39,m,ninguna (control preventivo),neurología,2026-09-25,1,0,0,0,0,0,0,0,0
+766,39,m,ninguna (control preventivo),neurología,2026-06-12,2,0,1,0,0,0,0,0,0
+767,79,f,"cardiopatía isquémica, hta e hipercolesterolemia",medicina interna,2026-02-06,5,1,0,1,0,0,1,1,1
+768,79,f,"cardiopatía isquémica, hta e hipercolesterolemia",geriatría,2025-11-10,5,1,0,1,0,0,1,1,1
+769,79,f,"cardiopatía isquémica, hta e hipercolesterolemia",medicina interna,2026-07-30,5,1,1,1,0,0,1,1,1
+770,79,f,"cardiopatía isquémica, hta e hipercolesterolemia",geriatría,2026-10-01,5,1,1,1,0,1,1,1,1
+771,69,m,"cardiopatía isquémica, hta e hipercolesterolemia",medicina interna,2026-09-05,4,1,0,1,0,0,1,0,1
+772,69,m,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2025-11-27,5,1,0,1,0,0,1,1,1
+773,89,f,fibrilación auricular y fallo cardíaco leve,urgencias hospitalarias,2026-03-04,3,1,0,1,0,1,1,0,1
+774,89,f,fibrilación auricular y fallo cardíaco leve,geriatría,2026-03-28,4,1,0,1,0,1,1,0,1
+775,82,f,"cardiopatía isquémica, hta e hipercolesterolemia",cardiología,2026-01-13,5,1,0,1,0,1,1,1,1
+776,82,f,"cardiopatía isquémica, hta e hipercolesterolemia",medicina interna,2026-09-17,5,1,0,1,0,0,1,1,1
+777,82,f,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2026-09-18,5,1,1,1,0,0,1,1,1
+778,82,f,"cardiopatía isquémica, hta e hipercolesterolemia",geriatría,2026-07-03,5,1,0,1,0,0,1,1,1
+779,53,m,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-02-14,5,0,0,1,0,0,1,1,0
+780,53,m,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2025-10-20,4,0,0,1,0,0,1,0,0
+781,53,m,"diabetes tipo 2, hta y dislipidemia",medicina interna,2025-11-12,6,0,0,1,1,0,1,1,0
+782,53,f,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-01-02,5,0,0,1,0,0,1,1,0
+783,53,f,"diabetes tipo 2, hta y dislipidemia",medicina interna,2026-07-09,5,0,0,1,0,0,1,1,0
+784,53,f,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-02-18,5,0,0,1,0,0,1,1,0
+785,53,f,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-07-17,5,0,0,1,0,1,1,1,0
+786,63,m,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-04-06,5,0,0,1,0,0,1,1,0
+787,63,m,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-01-20,4,0,0,1,0,0,1,0,0
+788,63,m,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-03-28,4,0,0,1,0,0,1,0,0
+789,63,m,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2025-12-23,5,0,1,1,0,0,1,1,0
+790,74,f,epoc y asma bronquial,urgencias hospitalarias,2026-09-12,4,0,0,0,0,0,1,0,1
+791,74,f,epoc y asma bronquial,urgencias hospitalarias,2026-02-22,4,0,1,0,0,0,1,0,1
+792,71,f,insuficiencia cardíaca congestiva (nyha iii),neurología,2026-10-07,4,0,0,1,0,1,1,0,1
+793,71,f,insuficiencia cardíaca congestiva (nyha iii),neumología,2026-01-26,4,0,0,1,0,1,1,0,1
+794,44,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-06-09,3,0,0,0,1,0,1,0,0
+795,44,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-02-24,3,0,1,0,1,1,1,0,0
+796,44,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-01-01,3,0,0,0,1,0,1,0,0
+797,63,m,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-09-13,5,0,1,1,0,0,1,1,0
+798,63,m,"diabetes tipo 2, hta y dislipidemia",endocrinología,2026-07-26,5,0,0,1,0,0,1,1,0
+799,79,f,fibrilación auricular y fallo cardíaco leve,cardiología,2026-08-25,5,1,1,1,0,1,1,1,1
+800,79,f,fibrilación auricular y fallo cardíaco leve,medicina interna,2025-11-30,3,1,0,1,0,1,1,0,1
+801,79,f,fibrilación auricular y fallo cardíaco leve,cardiología,2026-04-07,5,1,0,1,0,1,1,1,1
+802,83,f,fibrilación auricular y fallo cardíaco leve,cardiología,2026-03-04,5,1,1,1,0,1,1,1,1
+803,83,f,fibrilación auricular y fallo cardíaco leve,urgencias hospitalarias,2026-04-23,5,1,1,1,0,1,1,1,1
+804,58,f,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2025-12-20,4,0,0,1,0,0,1,0,0
+805,58,f,"diabetes tipo 2, hta y dislipidemia",medicina interna,2026-08-25,4,0,0,1,0,0,1,0,0
+806,69,f,artrosis crónica de rodilla e hipertensión,reumatología,2026-05-14,5,0,0,1,1,0,1,1,1
+807,69,f,artrosis crónica de rodilla e hipertensión,endocrinología,2025-11-23,3,0,0,1,0,0,1,0,1
+808,69,f,artrosis crónica de rodilla e hipertensión,neumología,2026-01-27,3,0,0,1,0,0,1,0,1
+809,69,f,artrosis crónica de rodilla e hipertensión,neurología,2026-07-08,4,0,0,1,0,0,1,0,1
+810,78,m,"cardiopatía isquémica, hta e hipercolesterolemia",cardiología,2026-08-09,6,1,1,1,0,1,1,1,1
+811,78,m,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2025-11-27,6,1,1,1,0,1,1,1,1
+812,57,m,"diabetes tipo 2, hta y dislipidemia",endocrinología,2025-11-15,5,0,0,1,0,0,1,1,0
+813,57,m,"diabetes tipo 2, hta y dislipidemia",medicina interna,2026-05-04,5,0,0,1,0,0,1,1,0
+814,61,m,epoc y asma bronquial,urgencias hospitalarias,2025-10-22,4,0,0,0,0,0,1,0,0
+815,61,m,epoc y asma bronquial,neumología,2026-09-24,4,0,0,0,0,0,1,0,0
+816,26,m,ninguna (control preventivo),psiquiatría,2026-02-05,1,0,1,0,0,0,0,0,0
+817,26,m,ninguna (control preventivo),medicina general,2026-07-21,1,0,0,0,0,0,0,0,0
+818,26,m,ninguna (control preventivo),psiquiatría,2026-04-20,1,0,0,0,0,0,0,0,0
+819,26,m,ninguna (control preventivo),neumología,2026-09-10,1,0,0,0,0,0,0,0,0
+820,87,m,insuficiencia cardíaca congestiva (nyha iii),medicina interna,2026-01-07,6,0,1,1,0,1,1,1,1
+821,87,m,insuficiencia cardíaca congestiva (nyha iii),geriatría,2026-09-05,5,0,1,1,0,1,1,1,1
+822,87,m,insuficiencia cardíaca congestiva (nyha iii),neumología,2025-11-22,4,0,0,1,0,1,1,0,1
+823,87,m,insuficiencia cardíaca congestiva (nyha iii),geriatría,2026-03-23,5,0,0,1,0,1,1,1,1
+824,55,f,epoc y asma bronquial,atención primaria / familia,2026-04-30,5,0,1,0,0,0,1,1,0
+825,55,f,epoc y asma bronquial,urgencias hospitalarias,2026-04-01,3,0,0,0,0,0,1,0,0
+826,55,f,epoc y asma bronquial,urgencias hospitalarias,2026-01-13,4,0,0,0,0,0,1,0,0
+827,31,m,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-08-22,3,0,0,0,1,0,1,0,0
+828,31,m,trastorno depresivo mayor e insomnio,psiquiatría,2026-01-25,3,0,0,0,1,0,1,0,0
+829,86,f,fibrilación auricular y fallo cardíaco leve,geriatría,2026-05-03,5,1,0,1,1,1,1,1,1
+830,86,f,fibrilación auricular y fallo cardíaco leve,medicina interna,2025-10-27,4,1,1,1,0,1,1,0,1
+831,86,f,fibrilación auricular y fallo cardíaco leve,cardiología,2026-01-14,4,1,1,1,0,1,1,0,1
+832,86,f,fibrilación auricular y fallo cardíaco leve,cardiología,2025-12-08,5,1,1,1,0,1,1,1,1
+833,56,m,trastorno depresivo mayor e insomnio,atención primaria / familia,2025-12-17,3,0,0,0,1,1,1,0,0
+834,56,m,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-07-02,3,0,0,0,1,0,1,0,0
+835,79,m,artrosis crónica de rodilla e hipertensión,urgencias hospitalarias,2026-08-09,5,0,0,1,1,0,1,1,1
+836,79,m,artrosis crónica de rodilla e hipertensión,neumología,2025-12-26,4,0,0,1,0,0,1,0,1
+837,79,m,artrosis crónica de rodilla e hipertensión,urgencias hospitalarias,2026-04-28,3,0,0,1,0,0,1,0,1
+838,79,m,artrosis crónica de rodilla e hipertensión,atención primaria / familia,2025-12-19,4,0,0,1,0,0,1,0,1
+839,80,f,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2026-01-05,5,1,1,1,0,0,1,1,1
+840,80,f,"cardiopatía isquémica, hta e hipercolesterolemia",cardiología,2025-10-28,6,1,1,1,0,1,1,1,1
+841,80,f,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2026-07-09,6,1,1,1,0,1,1,1,1
+842,76,f,insuficiencia cardíaca congestiva (nyha iii),neumología,2025-10-30,5,0,0,1,0,1,1,1,1
+843,76,f,insuficiencia cardíaca congestiva (nyha iii),geriatría,2025-12-22,5,0,0,1,0,1,1,1,1
+844,76,f,insuficiencia cardíaca congestiva (nyha iii),cardiología,2026-02-11,5,0,1,1,0,1,1,1,1
+845,76,f,insuficiencia cardíaca congestiva (nyha iii),psiquiatría,2026-02-12,5,0,0,1,1,1,1,1,1
+846,56,m,"diabetes tipo 2, hta y dislipidemia",medicina interna,2026-04-05,5,0,1,1,0,0,1,1,0
+847,56,m,"diabetes tipo 2, hta y dislipidemia",medicina interna,2026-04-25,5,0,1,1,0,0,1,1,0
+848,56,m,"diabetes tipo 2, hta y dislipidemia",medicina interna,2026-04-12,5,0,1,1,0,0,1,1,0
+849,33,m,ninguna (control preventivo),neurología,2025-12-03,1,0,1,0,0,0,0,0,0
+850,33,m,ninguna (control preventivo),endocrinología,2026-08-15,1,0,1,0,0,0,0,0,0
+851,33,m,ninguna (control preventivo),psiquiatría,2026-01-09,1,0,0,0,0,0,0,0,0
+852,41,m,trastorno depresivo mayor e insomnio,psiquiatría,2026-01-01,2,0,0,0,1,0,0,0,0
+853,41,m,trastorno depresivo mayor e insomnio,psiquiatría,2026-04-17,2,0,0,0,1,0,0,0,0
+854,53,m,epoc y asma bronquial,urgencias hospitalarias,2025-12-22,4,0,0,0,1,0,1,0,0
+855,53,m,epoc y asma bronquial,neumología,2025-10-31,3,0,0,0,0,0,1,0,0
+856,53,m,epoc y asma bronquial,neumología,2026-02-01,4,0,0,0,0,0,1,0,0
+857,75,f,"cardiopatía isquémica, hta e hipercolesterolemia",medicina interna,2026-02-23,6,1,1,1,0,0,1,1,1
+858,75,f,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2025-10-23,5,1,1,1,0,0,1,1,1
+859,73,f,fibrilación auricular y fallo cardíaco leve,medicina interna,2026-06-19,3,1,0,1,0,1,1,0,1
+860,73,f,fibrilación auricular y fallo cardíaco leve,cardiología,2025-11-17,3,1,0,1,0,1,1,0,1
+861,69,f,artrosis crónica de rodilla e hipertensión,urgencias hospitalarias,2026-01-09,4,0,0,1,0,0,1,0,1
+862,69,f,artrosis crónica de rodilla e hipertensión,medicina general,2026-06-25,4,0,0,1,0,0,1,0,1
+863,69,f,artrosis crónica de rodilla e hipertensión,medicina interna,2026-02-28,3,0,0,1,0,0,1,0,1
+864,76,f,insuficiencia cardíaca congestiva (nyha iii),medicina interna,2025-12-14,5,0,0,1,0,1,1,1,1
+865,76,f,insuficiencia cardíaca congestiva (nyha iii),urgencias hospitalarias,2026-08-04,5,0,0,1,0,1,1,1,1
+866,71,f,insuficiencia cardíaca congestiva (nyha iii),neumología,2025-10-13,5,0,0,1,0,1,1,1,1
+867,71,f,insuficiencia cardíaca congestiva (nyha iii),atención primaria / familia,2026-09-23,6,0,0,1,0,1,1,1,1
+868,61,m,epoc y asma bronquial,urgencias hospitalarias,2026-03-27,3,0,0,0,0,0,1,0,0
+869,61,m,epoc y asma bronquial,urgencias hospitalarias,2026-07-12,3,0,0,0,0,0,1,0,0
+870,61,m,epoc y asma bronquial,urgencias hospitalarias,2026-04-07,4,0,0,0,0,0,1,0,0
+871,61,m,epoc y asma bronquial,neumología,2026-08-01,5,0,1,1,0,1,1,1,0
+872,81,f,fibrilación auricular y fallo cardíaco leve,medicina interna,2026-02-27,4,1,1,1,0,1,1,0,1
+873,81,f,fibrilación auricular y fallo cardíaco leve,urgencias hospitalarias,2026-02-17,4,1,0,1,0,1,1,0,1
+874,81,f,fibrilación auricular y fallo cardíaco leve,urgencias hospitalarias,2025-12-30,4,1,0,1,1,1,1,0,1
+875,81,f,fibrilación auricular y fallo cardíaco leve,urgencias hospitalarias,2026-10-05,4,1,0,1,1,1,1,0,1
+876,73,m,insuficiencia cardíaca congestiva (nyha iii),neumología,2026-03-12,5,0,1,1,0,1,1,1,1
+877,73,m,insuficiencia cardíaca congestiva (nyha iii),psiquiatría,2025-12-22,4,0,0,1,0,1,1,0,1
+878,73,m,insuficiencia cardíaca congestiva (nyha iii),cardiología,2025-10-20,5,0,0,1,0,1,1,1,1
+879,73,m,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-02-12,6,0,0,1,0,1,1,1,1
+880,73,m,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2025-11-20,6,0,1,1,1,0,1,1,1
+881,73,m,"diabetes tipo 2, hta y dislipidemia",medicina interna,2025-12-16,5,0,0,1,0,0,1,1,1
+882,54,f,"diabetes tipo 2, hta y dislipidemia",medicina interna,2026-02-10,5,0,0,1,0,1,1,1,0
+883,54,f,"diabetes tipo 2, hta y dislipidemia",medicina interna,2026-04-22,5,0,0,1,0,0,1,1,0
+884,74,f,"cardiopatía isquémica, hta e hipercolesterolemia",geriatría,2026-09-20,4,1,0,1,0,0,1,0,1
+885,74,f,"cardiopatía isquémica, hta e hipercolesterolemia",urgencias hospitalarias,2026-09-07,6,1,0,1,0,1,1,1,1
+886,76,m,epoc y asma bronquial,neumología,2025-11-23,5,0,1,0,0,0,1,1,1
+887,76,m,epoc y asma bronquial,urgencias hospitalarias,2026-05-19,4,0,0,0,0,0,1,0,1
+888,76,m,epoc y asma bronquial,neumología,2026-05-30,3,0,0,0,0,0,1,0,1
+889,76,m,epoc y asma bronquial,atención primaria / familia,2025-12-10,4,0,0,0,0,0,1,0,1
+890,50,f,trastorno depresivo mayor e insomnio,psiquiatría,2026-05-28,3,0,0,0,1,0,1,0,0
+891,50,f,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-09-22,2,0,0,0,1,0,0,0,0
+892,81,m,fibrilación auricular y fallo cardíaco leve,urgencias hospitalarias,2026-07-22,4,1,0,1,0,1,1,0,1
+893,81,m,fibrilación auricular y fallo cardíaco leve,urgencias hospitalarias,2026-06-09,4,1,0,1,1,1,1,0,1
+894,81,m,fibrilación auricular y fallo cardíaco leve,cardiología,2026-04-15,4,1,0,1,0,1,1,0,1
+895,81,m,fibrilación auricular y fallo cardíaco leve,medicina interna,2026-09-12,5,1,0,1,1,1,1,1,1
+896,60,f,epoc y asma bronquial,atención primaria / familia,2026-03-28,3,0,0,0,0,0,1,0,0
+897,60,f,epoc y asma bronquial,atención primaria / familia,2026-07-26,4,0,0,1,0,0,1,0,0
+898,33,m,trastorno depresivo mayor e insomnio,atención primaria / familia,2025-10-26,2,0,0,0,1,0,0,0,0
+899,33,m,trastorno depresivo mayor e insomnio,psiquiatría,2026-09-17,2,0,0,0,1,0,0,0,0
+900,33,m,trastorno depresivo mayor e insomnio,atención primaria / familia,2026-03-01,3,0,0,0,1,0,1,0,0
+901,69,f,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2025-11-07,5,0,0,1,0,0,1,1,1
+902,69,f,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2026-06-07,6,0,0,1,0,1,1,1,1
+903,69,f,"diabetes tipo 2, hta y dislipidemia",atención primaria / familia,2025-10-27,4,0,0,1,0,0,1,0,1
