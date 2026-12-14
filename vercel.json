@@ -1,7 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "installCommand": "cd frontend && npm ci",
-  "buildCommand": "cd frontend && STATIC_EXPORT=true npm run build",
-  "outputDirectory": "frontend/out"
+  "installCommand": "if [ -d frontend ]; then cd frontend && npm ci; elif [ -f package.json ]; then npm ci; elif [ -d ../frontend ]; then cd ../frontend && npm ci; else pwd && ls -la && exit 1; fi",
+  "buildCommand": "DIR=\"$(pwd)\"; if [ -d frontend ]; then cd frontend; elif [ -f package.json ]; then :; elif [ -d ../frontend ]; then cd ../frontend; else pwd && ls -la && exit 1; fi && STATIC_EXPORT=true npm run build && rm -rf \"$DIR/public\" && cp -r out \"$DIR/public\"",
+  "outputDirectory": "public"
 }
